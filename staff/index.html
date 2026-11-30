@@ -62,7 +62,7 @@ main{padding:28px 32px 48px;min-width:0}
 h1{font-family:var(--display);font-weight:400;font-size:38px;line-height:1.05;margin:2px 0 0;text-transform:uppercase}
 :lang(th) h1{font-family:"Kanit",var(--display);font-weight:600;font-size:32px}
 h2{font-size:17px;margin:0}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:9px 16px;border:1.5px solid var(--green);background:var(--surface);color:var(--green);font-weight:600}
+.btn{text-decoration:none;display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:9px 16px;border:1.5px solid var(--green);background:var(--surface);color:var(--green);font-weight:600}
 .btn.primary{background:var(--green);color:#fff}
 .btn.lime{background:var(--lime);border-color:var(--lime);color:var(--green-deep)}
 .btn.sm{padding:5px 12px;font-size:13px}
@@ -413,7 +413,7 @@ tr:hover td{background:var(--surface-2)}
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
 </svg>
 
-<script src="../assets/js/analytics-config.js?v=6"></script>
+<script src="../assets/js/analytics-config.js?v=7"></script>
 <script>
 // ---- website traffic: Looker Studio report on the GA4 data, embedded ----
 (function(){
@@ -424,7 +424,10 @@ tr:hover td{background:var(--surface-2)}
     f.setAttribute("allowfullscreen","");f.style.cssText="width:100%;height:min(80vh,900px);border:0;border-radius:12px";
     box.appendChild(f);
   } else {
-    box.innerHTML='<div class="card-h"><h2>ยังไม่ได้เชื่อมรายงาน</h2><span class="badge b-orange">ตั้งค่า</span></div><ol style="margin:0;padding-left:20px;line-height:1.9"><li>ใส่ Measurement ID (G-…) ใน <span class="code">assets/js/analytics-config.js</span></li><li>สร้างรายงานใน Looker Studio จากข้อมูล GA4 แล้วเลือก File › Embed report</li><li>คัดลอก Embed URL ใส่ <span class="code">lookerEmbed</span> และลิงก์ Realtime ใส่ <span class="code">gaRealtime</span></li></ol>';
+    box.innerHTML='<div class="card-h"><h2>Google Analytics</h2><span class="badge b-green">เชื่อมแล้ว</span></div>'+
+      '<p style="margin:0 0 14px">ข้อมูลผู้เข้าชมเว็บจริงอยู่ใน Google Analytics (ต้องล็อกอินด้วยบัญชี Google ที่มีสิทธิ์)</p>'+
+      '<div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="'+(A.gaRealtime||"#")+'">ดูผู้ใช้ตอนนี้ (Realtime)</a><a class="btn" target="_blank" rel="noopener" href="'+(A.gaHome||"#")+'">รายงานทั้งหมด</a></div>'+
+      '<p class="muted" style="font-size:13px;margin:14px 0 0">อยากเห็นกราฟในหน้านี้เลย: สร้างรายงาน Looker Studio จากข้อมูล GA4 แล้วใส่ Embed URL ใน <span class="code">lookerEmbed</span></p>';
   }
 })();
 </script>
@@ -515,6 +518,7 @@ const EN={
 "การแจ้งเตือนและการจอง":"Notifications & booking","ยืนยันการจองทาง LINE":"Booking confirmation on LINE","เตือนก่อนกิจกรรม":"Reminder before session","1 วันก่อน":"1 day before","3 ชั่วโมงก่อน":"3 hours before","แจ้งทีมเมื่อรอบใกล้เต็ม":"Alert team when nearly full",
 "จองได้สูงสุดต่อครั้ง":"Max people per booking","ลบข้อมูลผู้จองอัตโนมัติ":"Auto-delete booker data","90 วันหลังกิจกรรม":"90 days after session","30 วันหลังกิจกรรม":"30 days after session","รับรายชื่อรอ":"Allow waitlist",
 "การเข้าชมเว็บ":"Website traffic","ข้อมูลจริงจาก Google Analytics":"Real data from Google Analytics","การเข้าชมเว็บไซต์":"Website traffic","ดูผู้ใช้ตอนนี้ (Realtime)":"Who\u2019s on now (Realtime)","นับเฉพาะผู้เข้าชมที่กดยอมรับคุกกี้ · ไม่เก็บชื่อ เบอร์โทร หรือรหัสจอง":"Counts only visitors who accepted cookies · No names, phone numbers or booking codes","ยังไม่ได้เชื่อมรายงาน":"Report not connected yet","ใส่ Measurement ID (G-…) ใน":"Put the Measurement ID (G-…) in","สร้างรายงานใน Looker Studio จากข้อมูล GA4 แล้วเลือก File › Embed report":"Build a Looker Studio report on the GA4 data, then choose File › Embed report","คัดลอก Embed URL ใส่":"Copy the Embed URL into","และลิงก์ Realtime ใส่":"and the Realtime link into",
+"เชื่อมแล้ว":"Connected","ข้อมูลผู้เข้าชมเว็บจริงอยู่ใน Google Analytics (ต้องล็อกอินด้วยบัญชี Google ที่มีสิทธิ์)":"Real website traffic is in Google Analytics (sign in with a Google account that has access)","รายงานทั้งหมด":"All reports","อยากเห็นกราฟในหน้านี้เลย: สร้างรายงาน Looker Studio จากข้อมูล GA4 แล้วใส่ Embed URL ใน":"To see charts on this page: build a Looker Studio report on the GA4 data and put its Embed URL in",
 "เปิดฟอร์มเพิ่มรอบใหม่ (ตัวอย่าง)":"Opens the new-session form (mockup)","ส่ง LINE แจ้งผู้จอง 19 คน (ตัวอย่าง)":"LINE message sent to 19 bookers (mockup)","ดาวน์โหลด bookings.csv (ตัวอย่าง)":"Downloads bookings.csv (mockup)","ค้นหาชื่อ เบอร์โทร หรือรหัสจอง…":"Search name, phone or booking code…",
 "รหัสจอง":"Booking code","ค้นหารหัส (ตัวอย่าง)":"Looks up the code (mockup)","เปิดฟอร์มเพิ่มรอบ (ตัวอย่าง)":"Opens the new-session form (mockup)","บันทึกแล้ว (ตัวอย่าง)":"Saved (mockup)","ยกเลิกรอบและแจ้งผู้จอง 40 คน (ตัวอย่าง)":"Session cancelled, 40 bookers notified (mockup)",
 "เปิดฟอร์มเพิ่มกิจกรรม (ตัวอย่าง)":"Opens the add-event form (mockup)","ค้นหากิจกรรม…":"Search events…","ดาวน์โหลดรายงาน PDF (ตัวอย่าง)":"Downloads the PDF report (mockup)","ส่งคำเชิญทางอีเมล (ตัวอย่าง)":"Invitation emailed (mockup)",
