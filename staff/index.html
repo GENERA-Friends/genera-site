@@ -75,6 +75,8 @@ h2{font-size:17px;margin:0}
 .grid{display:grid;gap:16px}
 .kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
 .two{grid-template-columns:1.5fr 1fr}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1100px){.three{grid-template-columns:1fr}}
 .kpi .label{font-size:13px;color:var(--ink-3);display:flex;align-items:center;gap:6px}
 .kpi .val{font-family:var(--display);font-size:40px;line-height:1.1;margin-top:6px}
 .kpi .delta{font-size:12px;font-weight:600;color:var(--green)}
@@ -336,8 +338,8 @@ tr:hover td{background:var(--surface-2)}
         <div><p class="script">ข้อมูลจริงจาก Google Analytics</p><h1>การเข้าชมเว็บไซต์</h1></div>
         <div class="actions"><a class="btn primary" id="gaLive" target="_blank" rel="noopener" hidden><svg class="i"><use href="#i-chart"/></svg>ดูผู้ใช้ตอนนี้ (Realtime)</a></div>
       </div>
-      <div class="card" id="trafficBox"></div>
-      <p class="muted" style="font-size:13px;margin:12px 0 0">นับเฉพาะผู้เข้าชมที่กดยอมรับคุกกี้ · ไม่เก็บชื่อ เบอร์โทร หรือรหัสจอง</p>
+      <div id="trafficBox"></div>
+      <p class="muted" style="font-size:13px;margin:12px 0 0">นับเฉพาะผู้เข้าชมที่กดยอมรับคุกกี้ · ไม่เก็บชื่อ เบอร์โทร หรือรหัสจอง · <span id="trafficUpd"></span></p>
     </section>
 
     <!-- ============ REPORTS ============ -->
@@ -415,20 +417,41 @@ tr:hover td{background:var(--surface-2)}
 
 <script src="../assets/js/analytics-config.js?v=7"></script>
 <script>
-// ---- website traffic: Looker Studio report on the GA4 data, embedded ----
+// ---- website traffic: real Google Analytics numbers from ../data/traffic.json ----
+// That file is refreshed every hour by .github/workflows/traffic.yml (scripts/fetch-ga.mjs).
 (function(){
   const A=window.GENERA_ANALYTICS||{},box=document.getElementById("trafficBox"),live=document.getElementById("gaLive");
   if(A.gaRealtime){live.href=A.gaRealtime;live.hidden=false;}
-  if(A.lookerEmbed){
-    const f=document.createElement("iframe");f.src=A.lookerEmbed;f.title="Website traffic report";f.loading="lazy";
-    f.setAttribute("allowfullscreen","");f.style.cssText="width:100%;height:min(80vh,900px);border:0;border-radius:12px";
-    box.appendChild(f);
-  } else {
-    box.innerHTML='<div class="card-h"><h2>Google Analytics</h2><span class="badge b-green">เชื่อมแล้ว</span></div>'+
-      '<p style="margin:0 0 14px">ข้อมูลผู้เข้าชมเว็บจริงอยู่ใน Google Analytics (ต้องล็อกอินด้วยบัญชี Google ที่มีสิทธิ์)</p>'+
-      '<div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="'+(A.gaRealtime||"#")+'">ดูผู้ใช้ตอนนี้ (Realtime)</a><a class="btn" target="_blank" rel="noopener" href="'+(A.gaHome||"#")+'">รายงานทั้งหมด</a></div>'+
-      '<p class="muted" style="font-size:13px;margin:14px 0 0">อยากเห็นกราฟในหน้านี้เลย: สร้างรายงาน Looker Studio จากข้อมูล GA4 แล้วใส่ Embed URL ใน <span class="code">lookerEmbed</span></p>';
-  }
+  const esc=v=>String(v).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const num=n=>Number(n||0).toLocaleString("en-US");
+  const delta=(a,b)=>!b?"":`<div class="delta${a<b?" down":""}">${a>=b?"+":""}${Math.round((a-b)/b*100)}% จากสัปดาห์ก่อน</div>`;
+  const bars=(rows,label)=>{const max=Math.max(1,...rows.map(r=>r[1]));return rows.length?rows.map(r=>`<div class="hbar"><span>${esc(label?label(r[0]):r[0])}</span><div class="bar"><i style="width:${Math.round(r[1]/max*100)}%"></i></div><b>${num(r[1])}</b></div>`).join(""):'<p class="muted" style="font-size:13px">ยังไม่มีข้อมูล</p>';};
+  Promise.all([fetch("../data/traffic.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null),
+    fetch("../data/events.json").then(r=>r.json()).catch(()=>({events:[]})),fetch("../data/programme.json").then(r=>r.json()).catch(()=>({sessions:[]}))])
+  .then(([t,ev,pg])=>{
+    if(!t){box.innerHTML='<div class="card"><div class="card-h"><h2>ยังไม่มีข้อมูลจาก Google Analytics</h2><span class="badge b-orange">รอตั้งค่า</span></div><p style="margin:0">ระบบจะดึงตัวเลขทุกชั่วโมงเมื่อใส่ GA_SA_KEY ใน GitHub Secrets แล้ว</p></div>';return;}
+    const names={};[...(ev.events||[]),...(pg.sessions||[])].forEach(x=>{names[x.id]=x.title&&x.title.th||x.id;});
+    const days=t.daily.slice(-14),max=Math.max(1,...days.map(d=>d.users));
+    const e=t.events||{};
+    box.innerHTML=`<div class="grid kpis">
+      <div class="card kpi"><div class="label">ผู้ใช้ตอนนี้ (30 นาที)</div><div class="val">${num(t.activeNow)}</div><div class="delta">ณ เวลาอัปเดตล่าสุด</div></div>
+      <div class="card kpi"><div class="label">ผู้เข้าชม 7 วัน</div><div class="val">${num(t.week.users)}</div>${delta(t.week.users,t.week.prevUsers)}</div>
+      <div class="card kpi"><div class="label">หน้าที่ถูกเปิด 7 วัน</div><div class="val">${num(t.week.views)}</div>${delta(t.week.views,t.week.prevViews)}</div>
+      <div class="card kpi"><div class="label">กดจองโปรแกรม 28 วัน</div><div class="val">${num(e.book_session)}</div><div class="delta">เปิดดูกิจกรรม ${num(e.view_activity)} ครั้ง</div></div>
+    </div>
+    <div class="grid two" style="margin-top:16px">
+      <div class="card"><div class="card-h"><h2>ผู้เข้าชมรายวัน (14 วัน)</h2><span class="badge b-green">ผู้ใช้</span></div>
+        <div class="chart">${days.map(d=>`<div class="col" title="${d.date}: ${d.users} คน, ${d.views} หน้า"><i style="height:${Math.max(2,Math.round(d.users/max*100))}%"></i><small>${+d.date.slice(8)}</small></div>`).join("")}</div></div>
+      <div class="card"><div class="card-h"><h2>กิจกรรมที่คนเปิดดูมากที่สุด</h2></div>${bars(t.activities||[],id=>names[id]||id)}</div>
+    </div>
+    <div class="grid three" style="margin-top:16px">
+      <div class="card"><div class="card-h"><h2>หน้าเว็บยอดนิยม</h2></div>${bars(t.pages||[],x=>x.replace(/ — GENERA$/,""))}</div>
+      <div class="card"><div class="card-h"><h2>อุปกรณ์</h2></div>${bars(t.devices||[])}</div>
+      <div class="card"><div class="card-h"><h2>ประเทศ</h2></div>${bars(t.countries||[])}</div>
+    </div>`;
+    document.getElementById("trafficUpd").textContent="อัปเดตล่าสุด "+new Intl.DateTimeFormat("th-TH",{timeZone:"Asia/Bangkok",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}).format(new Date(t.updatedAt));
+    if(typeof applyLang==="function"&&typeof lang!=="undefined")applyLang(lang);
+  });
 })();
 </script>
 <script>
@@ -519,6 +542,7 @@ const EN={
 "จองได้สูงสุดต่อครั้ง":"Max people per booking","ลบข้อมูลผู้จองอัตโนมัติ":"Auto-delete booker data","90 วันหลังกิจกรรม":"90 days after session","30 วันหลังกิจกรรม":"30 days after session","รับรายชื่อรอ":"Allow waitlist",
 "การเข้าชมเว็บ":"Website traffic","ข้อมูลจริงจาก Google Analytics":"Real data from Google Analytics","การเข้าชมเว็บไซต์":"Website traffic","ดูผู้ใช้ตอนนี้ (Realtime)":"Who\u2019s on now (Realtime)","นับเฉพาะผู้เข้าชมที่กดยอมรับคุกกี้ · ไม่เก็บชื่อ เบอร์โทร หรือรหัสจอง":"Counts only visitors who accepted cookies · No names, phone numbers or booking codes","ยังไม่ได้เชื่อมรายงาน":"Report not connected yet","ใส่ Measurement ID (G-…) ใน":"Put the Measurement ID (G-…) in","สร้างรายงานใน Looker Studio จากข้อมูล GA4 แล้วเลือก File › Embed report":"Build a Looker Studio report on the GA4 data, then choose File › Embed report","คัดลอก Embed URL ใส่":"Copy the Embed URL into","และลิงก์ Realtime ใส่":"and the Realtime link into",
 "เชื่อมแล้ว":"Connected","ข้อมูลผู้เข้าชมเว็บจริงอยู่ใน Google Analytics (ต้องล็อกอินด้วยบัญชี Google ที่มีสิทธิ์)":"Real website traffic is in Google Analytics (sign in with a Google account that has access)","รายงานทั้งหมด":"All reports","อยากเห็นกราฟในหน้านี้เลย: สร้างรายงาน Looker Studio จากข้อมูล GA4 แล้วใส่ Embed URL ใน":"To see charts on this page: build a Looker Studio report on the GA4 data and put its Embed URL in",
+"ผู้ใช้ตอนนี้ (30 นาที)":"Active now (30 min)","ณ เวลาอัปเดตล่าสุด":"at last update","ผู้เข้าชม 7 วัน":"Visitors, 7 days","หน้าที่ถูกเปิด 7 วัน":"Page views, 7 days","กดจองโปรแกรม 28 วัน":"Bookings, 28 days","ผู้เข้าชมรายวัน (14 วัน)":"Daily visitors (14 days)","ผู้ใช้":"Users","กิจกรรมที่คนเปิดดูมากที่สุด":"Most viewed activities","หน้าเว็บยอดนิยม":"Top pages","อุปกรณ์":"Devices","ประเทศ":"Countries","ยังไม่มีข้อมูล":"No data yet","ยังไม่มีข้อมูลจาก Google Analytics":"No Google Analytics data yet","รอตั้งค่า":"Setup needed","ระบบจะดึงตัวเลขทุกชั่วโมงเมื่อใส่ GA_SA_KEY ใน GitHub Secrets แล้ว":"Numbers are fetched every hour once GA_SA_KEY is added to GitHub Secrets",
 "เปิดฟอร์มเพิ่มรอบใหม่ (ตัวอย่าง)":"Opens the new-session form (mockup)","ส่ง LINE แจ้งผู้จอง 19 คน (ตัวอย่าง)":"LINE message sent to 19 bookers (mockup)","ดาวน์โหลด bookings.csv (ตัวอย่าง)":"Downloads bookings.csv (mockup)","ค้นหาชื่อ เบอร์โทร หรือรหัสจอง…":"Search name, phone or booking code…",
 "รหัสจอง":"Booking code","ค้นหารหัส (ตัวอย่าง)":"Looks up the code (mockup)","เปิดฟอร์มเพิ่มรอบ (ตัวอย่าง)":"Opens the new-session form (mockup)","บันทึกแล้ว (ตัวอย่าง)":"Saved (mockup)","ยกเลิกรอบและแจ้งผู้จอง 40 คน (ตัวอย่าง)":"Session cancelled, 40 bookers notified (mockup)",
 "เปิดฟอร์มเพิ่มกิจกรรม (ตัวอย่าง)":"Opens the add-event form (mockup)","ค้นหากิจกรรม…":"Search events…","ดาวน์โหลดรายงาน PDF (ตัวอย่าง)":"Downloads the PDF report (mockup)","ส่งคำเชิญทางอีเมล (ตัวอย่าง)":"Invitation emailed (mockup)",
@@ -526,7 +550,11 @@ const EN={
 };
 let lang="th";document.documentElement.lang="th";
 const orig=new WeakMap();
-function tr(s){if(lang!=="en")return s;const k=s.trim();if(EN[k])return s.replace(k,EN[k]);const m=k.match(/^เปิดรายละเอียด (\S+) \(ตัวอย่าง\)$/);return m?`Opens booking ${m[1]} (mockup)`:s;}
+function tr(s){if(lang!=="en")return s;const k=s.trim();if(EN[k])return s.replace(k,EN[k]);let m=k.match(/^เปิดรายละเอียด (\S+) \(ตัวอย่าง\)$/);if(m)return `Opens booking ${m[1]} (mockup)`;
+  if((m=k.match(/^([+-]?\d+)% จากสัปดาห์ก่อน$/)))return `${m[1]}% vs last week`;
+  if((m=k.match(/^เปิดดูกิจกรรม ([\d,]+) ครั้ง$/)))return `${m[1]} activity views`;
+  if(k.startsWith("อัปเดตล่าสุด "))return "Last updated "+k.slice(13);
+  return s;}
 function applyLang(l){
   lang=l;document.documentElement.lang=l;
   const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;

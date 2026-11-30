@@ -98,7 +98,15 @@ python3 -m http.server 8000
 
 กิจกรรมที่ผ่านไปแล้วไม่ต้องลบ ปฏิทินยังแสดงย้อนหลังได้
 
-## 5. หมายเหตุ / Notes
+## 5. สถิติผู้เข้าชม / Website traffic (Google Analytics)
+
+- เว็บส่งข้อมูลเข้า GA4 (`G-X40FVCSJ1B`) เฉพาะผู้ที่กดยอมรับคุกกี้ ตั้งค่าที่ `assets/js/analytics-config.js`
+- หน้า `/staff` › การเข้าชมเว็บ แสดงตัวเลขจาก `data/traffic.json` ซึ่ง GitHub Actions (`.github/workflows/traffic.yml`) ดึงจาก GA ทุกชั่วโมง
+- ต้องใส่กุญแจ service account ของ Google เป็น GitHub secret ชื่อ `GA_SA_KEY` ก่อน (ดูขั้นตอนใน PR ที่เพิ่มระบบนี้) ระหว่างยังไม่ใส่ งานจะข้ามไปเฉย ๆ
+- ทดสอบสคริปต์: `node scripts/fetch-ga.test.mjs`
+- Visitors who accept cookies are sent to GA4. Every hour a GitHub Action copies aggregate numbers into `data/traffic.json` (public), which `/staff` draws. Needs the `GA_SA_KEY` secret.
+
+## 6. หมายเหตุ / Notes
 
 - **พยากรณ์อากาศและเตือนความร้อน** ดึงข้อมูลสดจาก [Open-Meteo](https://open-meteo.com) (ฟรี ไม่ต้องใช้ API key) ใน `assets/js/weather.js` คำนวณดัชนีความร้อนจากอุณหภูมิและความชื้น แล้วแบ่งระดับตามเกณฑ์กรมอุตุนิยมวิทยา (เฝ้าระวัง 27–32.9 · เตือนภัย 33–41.9 · อันตราย 42–51.9 · อันตรายมาก ≥52 °C) พยากรณ์ล่วงหน้าได้ 16 วัน ถ้าเพิ่มสวนใหม่ ให้ใส่พิกัดใน `COORDS` ในไฟล์นั้นด้วย
   Weather & heat warnings use live Open-Meteo data (no API key), with heat index levels from the Thai Meteorological Department scale. Forecasts cover 16 days ahead. When adding a new park, add its coordinates to `COORDS` in `assets/js/weather.js`.
