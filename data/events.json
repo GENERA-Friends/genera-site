@@ -2222,6 +2222,276 @@
           "url": "https://web.facebook.com/TimeOutBangkokTH/posts/pfbid032Xzvz91mGcbMm5pM4FUdqLC9eQApvPtaz1jmxQXffqYoGP5mb2kb8NueXqw62URzl"
         }
       ]
+    },
+    {
+      "id": "suanluang-flowers-2026",
+      "title": {
+        "th": "งานพรรณไม้งามอร่ามสวนหลวง ร.9 ประจำปี 2569",
+        "en": "Suan Luang Rama IX Flower Festival 2026"
+      },
+      "description": {
+        "th": "งานดอกไม้ประจำปีของสวนหลวง ร.9 กลับมา 10 วันเต็ม แปลงดอกไม้เมืองหนาวและสวนจัดแสดงกระจายทั่วพื้นที่กว่า 500 ไร่ มีตลาดต้นไม้และของกิน การแสดงทางวัฒนธรรม ดนตรีสด และไฟประดับสวนช่วงค่ำ จัดโดยมูลนิธิสวนหลวง ร.9 ร่วมกับ กทม. และภาคีหลายหน่วยงาน สวนกว้างมาก ใส่รองเท้าสบาย ๆ และเผื่อเวลาเดิน",
+        "en": "Suan Luang Rama IX's yearly flower festival is back for ten days: cool-season flower beds and themed gardens across the 500-rai park, plant and food markets, cultural shows, live music and lit-up gardens after dark. By the Suan Luang Rama IX Foundation with the BMA and partners. The park is huge — wear comfortable shoes and allow time to walk."
+      },
+      "date": "2026-12-01",
+      "end_date": "2026-12-10",
+      "start": "05:00",
+      "end": "19:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "suanluang",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "rest",
+      "effort": "moderate",
+      "cost": {
+        "th": "ค่าเข้า 20 บาท/คน · รถยนต์ 50 บาท",
+        "en": "B20 per person · B50 per car"
+      },
+      "organiser": {
+        "th": "มูลนิธิสวนหลวง ร.9 × กรุงเทพมหานคร",
+        "en": "Suan Luang Rama IX Foundation × BMA"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "05:00–19:00",
+          "th": "เปิดทุกวัน 1–10 ธ.ค. (Sanook ระบุปิด 20:00 น. ควรเช็กอีกครั้ง)",
+          "en": "Open daily, 1–10 Dec (Sanook lists closing at 20:00 — worth re-checking)"
+        },
+        {
+          "time": "—",
+          "th": "เดินทาง: MRT สายสีเหลือง สถานีสวนหลวง ร.9",
+          "en": "Getting there: MRT Yellow Line, Suan Luang Rama IX station"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · งานพรรณไม้งามอร่ามสวนหลวง ร.9 ปี 2569 (17 พ.ย.)",
+            "en": "Bangkok Biz News · Suan Luang Rama IX Flower Festival 2026 (17 Nov)"
+          },
+          "url": "https://www.bangkokbiznews.com/news/news-update/1261185"
+        },
+        {
+          "label": {
+            "th": "Sanook · งานพรรณไม้งามอร่ามสวนหลวง ร.9 ปี 2569",
+            "en": "Sanook · Suan Luang Rama IX Flower Festival 2026"
+          },
+          "url": "https://www.sanook.com/news/9910966/"
+        },
+        {
+          "label": {
+            "th": "Time Out Bangkok · Suan Luang Rama IX Flower Festival",
+            "en": "Time Out Bangkok · Suan Luang Rama IX Flower Festival"
+          },
+          "url": "https://www.timeout.com/bangkok/news/suan-luang-rama-ix-flower-festival-2026-in-bangkok-091126"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "dhamma-benjakitti-1205",
+      "title": {
+        "th": "ธรรมะในสวน · ธันวาคม",
+        "en": "Dhamma in the Park — December"
+      },
+      "description": {
+        "th": "กิจกรรมเช้าวันเสาร์แรกของเดือนที่สวนเบญจกิติ โดยศูนย์ฯ สิริกิติ์ ร่วมกับ กทม. (ปีที่ 3) แต่ละเดือนสลับกันระหว่างพระนักเทศน์และผู้เชี่ยวชาญด้านสุขภาพกาย–ใจ ฟรี ผู้จัดเตรียมเสื่อและเก้าอี้ไว้ให้ ยังไม่ประกาศวิทยากรและหัวข้อของเดือนธันวาคม และจุดจัดงานเคยย้ายระหว่างลานองค์พระกับอาคารโรงงานยาสูบ 5 ควรเช็กเพจ QSNCC ก่อนไป",
+        "en": "A first-Saturday-of-the-month morning session at Benjakitti Park, run by QSNCC with the BMA (now in its third year). Months alternate between Buddhist monks and body-and-mind health experts. Free; mats and chairs provided. December's speaker and topic haven't been announced, and the spot has moved between the Buddha image plaza and Tobacco Factory Building 5 — check QSNCC's page before going."
+      },
+      "date": "2026-12-05",
+      "end_date": "",
+      "start": "08:30",
+      "end": "10:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "ลานองค์พระ (ยืนยันอีกครั้ง)",
+        "en": "Buddha image plaza (to be confirmed)"
+      },
+      "category": "wellness",
+      "effort": "gentle",
+      "cost": {
+        "th": "ฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "ศูนย์การประชุมแห่งชาติสิริกิติ์ × กรุงเทพมหานคร",
+        "en": "QSNCC × Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "ThaiPR · ธรรมะในสวน ปีที่ 3 จัดทุกเสาร์แรกของเดือนตลอดปี 2569",
+            "en": "ThaiPR · Dhamma in the Park year 3, every first Saturday through 2026"
+          },
+          "url": "https://www.thaipr.net/?p=3687970"
+        },
+        {
+          "label": {
+            "th": "QSNCC · Happening",
+            "en": "QSNCC · Happening"
+          },
+          "url": "https://www.qsncc.com/en/whats-on/happening"
+        }
+      ],
+      "image": "",
+      "venue_check": true,
+      "poster_only": false
+    },
+    {
+      "id": "lumpini-aerobics-dec",
+      "title": {
+        "th": "แอโรบิกสวนลุมพินี ประจำเดือนธันวาคม",
+        "en": "Lumpini Park aerobics — December"
+      },
+      "description": {
+        "th": "เต้นแอโรบิกฟรีทุกวันที่ลานแอโรบิกสวนลุมพินี (หลังพระบรมรูป ร.6) ท่าพื้นฐาน มือใหม่ทำตามได้ ยังไม่ได้รับโปสเตอร์รายชื่อผู้นำเต้นเดือนนี้ เวลาด้านล่างอิงตามรอบปกติของ กทม.",
+        "en": "Free aerobics every day at Lumpini Park's aerobics ground (behind the King Rama VI statue). Basic routines that beginners can follow. We don't have this month's instructor poster yet; the times below follow the BMA's regular sessions."
+      },
+      "date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "start": "18:00",
+      "end": "19:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "lumpini",
+      "venue": {
+        "th": "ลานแอโรบิก หลังพระบรมรูป ร.6",
+        "en": "Aerobics ground behind the King Rama VI statue"
+      },
+      "category": "wellness",
+      "effort": "moderate",
+      "cost": {
+        "th": "ฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร · สวนลุมพินี",
+        "en": "Bangkok Metropolitan Administration · Lumpini Park"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "18:00–19:00",
+          "th": "จันทร์–ศุกร์ รอบ 1",
+          "en": "Mon–Fri, round 1"
+        },
+        {
+          "time": "19:00–20:00",
+          "th": "จันทร์–ศุกร์ รอบ 2",
+          "en": "Mon–Fri, round 2"
+        },
+        {
+          "time": "17:00–18:00",
+          "th": "เสาร์–อาทิตย์และวันหยุด มีรอบเดียว",
+          "en": "Sat, Sun & holidays · one round"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "ข่าวประชาสัมพันธ์ กทม. · แอโรบิกสวนลุมพินีกลับมาจัดตามปกติ (18:00 และ 19:00 น.)",
+            "en": "BMA press release · Lumpini aerobics resumes (18:00 and 19:00)"
+          },
+          "url": "https://pr-bangkok.com/?p=592293"
+        },
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · แอโรบิกสวนลุมพินี (เวลารอบ, เม.ย. 69)",
+            "en": "Bangkok Biz News · Lumpini aerobics (session times, Apr 2026)"
+          },
+          "url": "https://www.bangkokbiznews.com/lifestyle/judprakai/1229082"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "redcross-2027",
+      "title": {
+        "th": "งานกาชาด ประจำปี 2570",
+        "en": "Red Cross Fair 2027"
+      },
+      "description": {
+        "th": "งานกาชาดประจำปีกลับมาที่สวนลุมพินี 14 วันเต็ม ภายใต้แนวคิด ‘ล้านดวงใจ ล้านการให้ ล้านรอยยิ้ม’ มีร้านอาหารและของดีจากทั่วประเทศ ร้านค้า เกมงานวัด เครื่องเล่น และสอยดาวลุ้นรางวัล รายได้สมทบงานของสภากาชาดไทย เข้างานฟรี คนเยอะมากช่วงค่ำและวันหยุด แนะนำเดินทางด้วย MRT สีลม หรือ BTS ศาลาแดง",
+        "en": "The annual Red Cross Fair returns to Lumphini Park for 14 days, themed ‘a million hearts, a million gifts, a million smiles’. Food and products from around Thailand, shopping stalls, classic fair games, rides and prize draws, with proceeds supporting the Thai Red Cross. Free entry. Very crowded in the evenings and at weekends — MRT Silom or BTS Sala Daeng is easiest."
+      },
+      "date": "2027-01-18",
+      "end_date": "2027-01-31",
+      "start": "11:00",
+      "end": "22:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "lumpini",
+      "venue": {
+        "th": "ทั่วสวนลุมพินี",
+        "en": "Across Lumphini Park"
+      },
+      "category": "market",
+      "effort": "light",
+      "cost": {
+        "th": "เข้างานฟรี",
+        "en": "Free entry"
+      },
+      "organiser": {
+        "th": "สภากาชาดไทย",
+        "en": "Thai Red Cross Society"
+      },
+      "registration": {
+        "text": {
+          "th": "ร่วมสนุกออนไลน์ได้ที่ iredcross.org",
+          "en": "Online games and draws at iredcross.org"
+        },
+        "url": "https://www.iredcross.org"
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "Time Out Thailand · งานกาชาด 18–31 ม.ค. 2570",
+            "en": "Time Out Thailand · Red Cross Fair, 18–31 Jan 2027 (TH)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/red-cross-fair-101226"
+        },
+        {
+          "label": {
+            "th": "Time Out Bangkok · Red Cross Fair January 2027",
+            "en": "Time Out Bangkok · Red Cross Fair January 2027"
+          },
+          "url": "https://www.timeout.com/bangkok/news/bangkoks-red-cross-fair-this-january-2027-082226"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
     }
   ]
 }

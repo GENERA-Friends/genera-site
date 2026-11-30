@@ -114,6 +114,8 @@ collections:
           value: wachira
         - label: อุทยานเฉลิมพระเกียรติสมเด็จย่า
           value: somdetya
+        - label: สวนหลวง ร.9
+          value: suanluang
       - widget: object
         collapsed: false
         fields:
@@ -523,6 +525,8 @@ collections:
           value: wachira
         - label: อุทยานเฉลิมพระเกียรติสมเด็จย่า
           value: somdetya
+        - label: สวนหลวง ร.9
+          value: suanluang
       - name: image
         label: รูป
         widget: image

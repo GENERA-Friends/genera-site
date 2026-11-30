@@ -199,7 +199,8 @@ const PARKS = {
   lumpini:{th:"ลุมพินีสถาน สวนลุมพินี",en:"Lumphinisathan, Lumphini Park",dth:"เขตปทุมวัน",den:"Pathum Wan"},
   santi:{th:"สวนสันติชัยปราการ",en:"Santichaiprakan Park",dth:"เขตพระนคร",den:"Phra Nakhon"},
   wachira:{th:"สวนวชิรเบญจทัศ (สวนรถไฟ)",en:"Wachirabenchathat (Rot Fai) Park",dth:"เขตจตุจักร",den:"Chatuchak"},
-  somdetya:{th:"อุทยานเฉลิมพระเกียรติสมเด็จย่า",en:"Princess Mother Memorial Park",dth:"เขตคลองสาน",den:"Khlong San"}
+  somdetya:{th:"อุทยานเฉลิมพระเกียรติสมเด็จย่า",en:"Princess Mother Memorial Park",dth:"เขตคลองสาน",den:"Khlong San"},
+  suanluang:{th:"สวนหลวง ร.9",en:"Suan Luang Rama IX",dth:"เขตประเวศ",den:"Prawet"}
 };
 const MOODS = {
   rest:{icon:"sofa",th:"เหนื่อย อยากพัก",en:"Tired — I just want to rest",sth:"กิจกรรมเบามาก นั่งฟัง นั่งดู",sen:"Very gentle — sit, listen, watch",fn:e=>e.lv==="gentle"&&e.cat!=="market"},

@@ -20,7 +20,7 @@
   const COORDS={
     chula:[13.7387,100.5248], benjakitti:[13.7295,100.5586], benjasiri:[13.7302,100.5683],
     rama8:[13.7700,100.4935], lumpini:[13.7314,100.5413], santi:[13.7637,100.4957],
-    wachira:[13.8078,100.5530], somdetya:[13.7324,100.4948]
+    wachira:[13.8078,100.5530], somdetya:[13.7324,100.4948], suanluang:[13.6869,100.6644]
   };
   const IDS=Object.keys(COORDS);
   const FORECAST_DAYS=16, STALE_MS=30*60*1000, CACHE_KEY="genera-wx1";
