@@ -172,7 +172,7 @@ tr:hover td{background:var(--surface-2)}
 </style>
 </head>
 <body>
-<div class="mock-banner"><span>ภาพตัวอย่างหลังบ้าน (Mockup) · ข้อมูลทั้งหมดเป็นข้อมูลสมมติ ปุ่มต่าง ๆ ยังไม่บันทึกจริง</span><span class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-lang="th" aria-pressed="true">ไทย</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span></div>
+<div class="mock-banner"><span>ภาพตัวอย่างหลังบ้าน (Mockup) · ข้อมูลเป็นข้อมูลสมมติ ยกเว้นหน้า “การเข้าชมเว็บ” ที่เป็นข้อมูลจริง</span><span class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-lang="th" aria-pressed="true">ไทย</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span></div>
 
 <div class="app">
   <aside class="side" id="side">
@@ -185,6 +185,7 @@ tr:hover td{background:var(--surface-2)}
     <button class="nav" data-view="checkin"><svg class="i"><use href="#i-scan"/></svg><span>เช็กอิน<small>Check-in</small></span></button>
     <button class="nav" data-view="schedule"><svg class="i"><use href="#i-cal"/></svg><span>ตารางโปรแกรม<small>Schedule</small></span></button>
     <button class="nav" data-view="events"><svg class="i"><use href="#i-star"/></svg><span>กิจกรรมในสวน<small>Park events</small></span></button>
+    <button class="nav" data-view="traffic"><svg class="i"><use href="#i-users"/></svg><span>การเข้าชมเว็บ<small>Website traffic</small></span><em class="count" style="background:var(--green-soft);color:var(--green)">LIVE</em></button>
     <button class="nav" data-view="reports"><svg class="i"><use href="#i-chart"/></svg><span>รายงาน<small>Reports</small></span></button>
     <button class="nav" data-view="settings"><svg class="i"><use href="#i-gear"/></svg><span>ตั้งค่า<small>Settings</small></span></button>
     <div class="me"><span class="avatar">ป</span><div>ปลา (ผู้ดูแล)<small>Admin · ออกจากระบบ</small></div></div>
@@ -329,6 +330,16 @@ tr:hover td{background:var(--surface-2)}
       </div>
     </section>
 
+    <!-- ============ TRAFFIC (real Google Analytics data) ============ -->
+    <section class="view" id="v-traffic">
+      <div class="top">
+        <div><p class="script">ข้อมูลจริงจาก Google Analytics</p><h1>การเข้าชมเว็บไซต์</h1></div>
+        <div class="actions"><a class="btn primary" id="gaLive" target="_blank" rel="noopener" hidden><svg class="i"><use href="#i-chart"/></svg>ดูผู้ใช้ตอนนี้ (Realtime)</a></div>
+      </div>
+      <div class="card" id="trafficBox"></div>
+      <p class="muted" style="font-size:13px;margin:12px 0 0">นับเฉพาะผู้เข้าชมที่กดยอมรับคุกกี้ · ไม่เก็บชื่อ เบอร์โทร หรือรหัสจอง</p>
+    </section>
+
     <!-- ============ REPORTS ============ -->
     <section class="view" id="v-reports">
       <div class="top">
@@ -402,6 +413,21 @@ tr:hover td{background:var(--surface-2)}
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
 </svg>
 
+<script src="../assets/js/analytics-config.js?v=5"></script>
+<script>
+// ---- website traffic: Looker Studio report on the GA4 data, embedded ----
+(function(){
+  const A=window.GENERA_ANALYTICS||{},box=document.getElementById("trafficBox"),live=document.getElementById("gaLive");
+  if(A.gaRealtime){live.href=A.gaRealtime;live.hidden=false;}
+  if(A.lookerEmbed){
+    const f=document.createElement("iframe");f.src=A.lookerEmbed;f.title="Website traffic report";f.loading="lazy";
+    f.setAttribute("allowfullscreen","");f.style.cssText="width:100%;height:min(80vh,900px);border:0;border-radius:12px";
+    box.appendChild(f);
+  } else {
+    box.innerHTML='<div class="card-h"><h2>ยังไม่ได้เชื่อมรายงาน</h2><span class="badge b-orange">ตั้งค่า</span></div><ol style="margin:0;padding-left:20px;line-height:1.9"><li>ใส่ Measurement ID (G-…) ใน <span class="code">assets/js/analytics-config.js</span></li><li>สร้างรายงานใน Looker Studio จากข้อมูล GA4 แล้วเลือก File › Embed report</li><li>คัดลอก Embed URL ใส่ <span class="code">lookerEmbed</span> และลิงก์ Realtime ใส่ <span class="code">gaRealtime</span></li></ol>';
+  }
+})();
+</script>
 <script>
 // ---- sample data (all fictional) ----
 const bookings=[
@@ -453,7 +479,7 @@ const h=location.hash.slice(1);if(h&&document.getElementById("v-"+h))show(h);
 
 // ---- language switch (TH / EN) ----
 const EN={
-"ภาพตัวอย่างหลังบ้าน (Mockup) · ข้อมูลทั้งหมดเป็นข้อมูลสมมติ ปุ่มต่าง ๆ ยังไม่บันทึกจริง":"Back-office mockup · All data is fictional · Buttons don't save anything yet",
+"ภาพตัวอย่างหลังบ้าน (Mockup) · ข้อมูลเป็นข้อมูลสมมติ ยกเว้นหน้า “การเข้าชมเว็บ” ที่เป็นข้อมูลจริง":"Back-office mockup · Sample data, except “Website traffic”, which is real",
 "Staff · หลังบ้าน":"Staff · Back office","วันนี้":"Today","การจอง":"Bookings","เช็กอิน":"Check-in","ตารางโปรแกรม":"Schedule","กิจกรรมในสวน":"Park events","รายงาน":"Reports","ตั้งค่า":"Settings",
 "ป":"P","ปลา (ผู้ดูแล)":"Pla (Admin)","Admin · ออกจากระบบ":"Admin · Sign out","เมนู":"Menu",
 "สวัสดีตอนเช้า ปลา!":"Good morning, Pla!","วันอาทิตย์ 22 พ.ย. 2569":"Sunday 22 Nov 2026","สแกนเช็กอิน":"Scan check-in","เพิ่มรอบ":"Add session",
@@ -488,6 +514,7 @@ const EN={
 "ทีมงาน":"Team","เชิญสมาชิก":"Invite member","บทบาท":"Role","สิทธิ์":"Access","ปลา":"Pla","ผู้ดูแล":"Admin","ทุกอย่าง":"Everything","มิ้นท์":"Mint","บรรณาธิการ":"Editor","กิจกรรม, ตาราง":"Events, schedule","เจ":"Jay","ครูต้อม":"Kru Tom","อาสาหน้างาน":"On-site volunteer","เช็กอินเท่านั้น":"Check-in only",
 "การแจ้งเตือนและการจอง":"Notifications & booking","ยืนยันการจองทาง LINE":"Booking confirmation on LINE","เตือนก่อนกิจกรรม":"Reminder before session","1 วันก่อน":"1 day before","3 ชั่วโมงก่อน":"3 hours before","แจ้งทีมเมื่อรอบใกล้เต็ม":"Alert team when nearly full",
 "จองได้สูงสุดต่อครั้ง":"Max people per booking","ลบข้อมูลผู้จองอัตโนมัติ":"Auto-delete booker data","90 วันหลังกิจกรรม":"90 days after session","30 วันหลังกิจกรรม":"30 days after session","รับรายชื่อรอ":"Allow waitlist",
+"การเข้าชมเว็บ":"Website traffic","ข้อมูลจริงจาก Google Analytics":"Real data from Google Analytics","การเข้าชมเว็บไซต์":"Website traffic","ดูผู้ใช้ตอนนี้ (Realtime)":"Who\u2019s on now (Realtime)","นับเฉพาะผู้เข้าชมที่กดยอมรับคุกกี้ · ไม่เก็บชื่อ เบอร์โทร หรือรหัสจอง":"Counts only visitors who accepted cookies · No names, phone numbers or booking codes","ยังไม่ได้เชื่อมรายงาน":"Report not connected yet","ใส่ Measurement ID (G-…) ใน":"Put the Measurement ID (G-…) in","สร้างรายงานใน Looker Studio จากข้อมูล GA4 แล้วเลือก File › Embed report":"Build a Looker Studio report on the GA4 data, then choose File › Embed report","คัดลอก Embed URL ใส่":"Copy the Embed URL into","และลิงก์ Realtime ใส่":"and the Realtime link into",
 "เปิดฟอร์มเพิ่มรอบใหม่ (ตัวอย่าง)":"Opens the new-session form (mockup)","ส่ง LINE แจ้งผู้จอง 19 คน (ตัวอย่าง)":"LINE message sent to 19 bookers (mockup)","ดาวน์โหลด bookings.csv (ตัวอย่าง)":"Downloads bookings.csv (mockup)","ค้นหาชื่อ เบอร์โทร หรือรหัสจอง…":"Search name, phone or booking code…",
 "รหัสจอง":"Booking code","ค้นหารหัส (ตัวอย่าง)":"Looks up the code (mockup)","เปิดฟอร์มเพิ่มรอบ (ตัวอย่าง)":"Opens the new-session form (mockup)","บันทึกแล้ว (ตัวอย่าง)":"Saved (mockup)","ยกเลิกรอบและแจ้งผู้จอง 40 คน (ตัวอย่าง)":"Session cancelled, 40 bookers notified (mockup)",
 "เปิดฟอร์มเพิ่มกิจกรรม (ตัวอย่าง)":"Opens the add-event form (mockup)","ค้นหากิจกรรม…":"Search events…","ดาวน์โหลดรายงาน PDF (ตัวอย่าง)":"Downloads the PDF report (mockup)","ส่งคำเชิญทางอีเมล (ตัวอย่าง)":"Invitation emailed (mockup)",

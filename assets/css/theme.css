@@ -426,3 +426,9 @@ body:not([data-route="home"]) main.page > section > .page-title,
 
 /* about-us block lives on the About page (reached from the footer) */
 [data-route="about"] .hx-about{padding:var(--s6) 0}
+
+/* ---------- cookie consent (Google Analytics) ---------- */
+.consent{position:fixed;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;max-width:720px;margin-inline:auto;display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s4);padding:var(--s4) var(--s5);background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--r-lg);box-shadow:var(--shadow-2)}
+.consent p{flex:1 1 280px;margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
+.consent-btns{display:flex;gap:var(--s2)}
+.foot-cookie{color:inherit;font-size:14px;padding:0}

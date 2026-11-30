@@ -650,7 +650,7 @@ function render(){
   if(panel.mode)renderPanel();
 }
 function fromHash(){const h=location.hash.replace("#","");state.route=ROUTES.includes(h)?h:"home";}
-window.addEventListener("hashchange",()=>{fromHash();closeAll(false);render();window.scrollTo(0,0);const h=$(`[data-route="${state.route}"] h1`);if(h)h.focus({preventScroll:true});});
+window.addEventListener("hashchange",()=>{fromHash();closeAll(false);render();window.genera_track("page_view",{page_title:document.title,page_location:location.href});window.scrollTo(0,0);const h=$(`[data-route="${state.route}"] h1`);if(h)h.focus({preventScroll:true});});
 function go(route){if(location.hash==="#"+route){render();window.scrollTo(0,0);}else location.hash=route;}
 
 /* ================= overlays ================= */
@@ -708,6 +708,7 @@ document.addEventListener("focusout",hideTip);addEventListener("scroll",hideTip,
 function openPanel(mode,uid,opener){
   if(overlay.current==="panel")panel.hist.push({mode:panel.mode,uid:panel.uid});else panel.hist=[];
   panel.mode=mode;panel.uid=uid;panel.sel=null;renderPanel();
+  if(mode==="detail"){const e=findEvent(uid),w=wxOf(e);window.genera_track("view_activity",{activity_id:e.id,park:e.park||"chula",activity_kind:e.kind,heat_level:w&&!w.later?w.level:-1});}
   if(overlay.current!=="panel"){if(overlay.current)closeAll(false);show("panel",opener);}else setTimeout(()=>focusIn("panel"),20);
 }
 function panelBack(){const p=panel.hist.pop();if(!p)return hide();panel.mode=p.mode;panel.uid=p.uid;renderPanel();setTimeout(()=>focusIn("panel"),20);}
@@ -840,7 +841,7 @@ function wireBooking(e,plan){
       if(free.length<people){const se=$("#spotErr");se.hidden=false;se.textContent=t("spotErr")(free.length,spotLabel(ty,plan.kind));se.scrollIntoView({block:"nearest"});return;}
       const start=panel.sel!=null?panel.sel:free[0].i;spots=[start,...free.filter(s=>s.i!==start).sort((a,b)=>Math.abs(a.i-start)-Math.abs(b.i-start)).slice(0,people-1).map(s=>s.i)];}
     savedName=inp.value.trim();ls.set("genera-name2",savedName);
-    bookings.push({uid:e.uid,name:savedName,people,spots,type:plan?panel.selType:null,code:codeFor(e.uid,savedName)});saveBookings();
+    bookings.push({uid:e.uid,name:savedName,people,spots,type:plan?panel.selType:null,code:codeFor(e.uid,savedName)});saveBookings();window.genera_track("book_session",{activity_id:e.id,people});
     panel.hist=[];panel.mode="booked";panel.selType=null;panel.sel=null;panel.people=null;renderPanel();renderChrome();announce(t("youreBooked"));setTimeout(()=>focusIn("panel"),20);});
 }
 function keepForm(fn,refocus){const name=$("#bName")?$("#bName").value:"";const scroll=$("#pBody").scrollTop;fn();if($("#bName"))$("#bName").value=name;$("#pBody").scrollTop=scroll;const f=refocus&&$("#pBody").querySelector(refocus);if(f)f.focus();}
@@ -854,7 +855,7 @@ $("#q").addEventListener("input",ev=>{clearTimeout(qTimer);qTimer=setTimeout(()=
 document.addEventListener("click",async ev=>{
   const b=ev.target.closest("button,a");if(!b)return;
   if(b.getAttribute("aria-disabled")==="true"){ev.preventDefault();return;}
-  if(b.dataset.lang){state.lang=b.dataset.lang;ls.set("genera-lang2",state.lang);render();return;}
+  if(b.dataset.lang){state.lang=b.dataset.lang;ls.set("genera-lang2",state.lang);render();window.genera_track("change_language",{language:state.lang});return;}
   if(b.hasAttribute("data-wxretry")){WX.load(true).then(onWx,onWx);onWx();return;}
   if(b.hasAttribute("data-back")){panelBack();return;}
   if(b.dataset.close){hide();return;}
