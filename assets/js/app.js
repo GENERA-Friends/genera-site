@@ -7,7 +7,7 @@ const T = {
   th:{
     skip:"ข้ามไปที่เนื้อหา", nav:{home:"หน้าแรก",events:"กิจกรรม",map:"แผนผังอุทยาน",about:"เกี่ยวกับ"},
     myBookings:"กิจกรรมของฉัน", menu:"เมนู", close:"ปิด", back:"ย้อนกลับ",
-    heroTitle:"สวนของชุมชน พื้นที่ของทุกวัน", heroText:"ต้นแบบปฏิทินกิจกรรมของอุทยาน 100 ปี จุฬาฯ รวมกิจกรรมจริงในสวนและสวนใกล้เคียง กับโปรแกรมประจำสัปดาห์ที่ออกแบบให้คนเลิกงาน",
+    heroTitle:"สวนของชุมชน พื้นที่ของทุกวัน", heroText:"ต้นแบบปฏิทินกิจกรรมของอุทยาน 100 ปี จุฬาฯ รวมกิจกรรมจริงในสวน กับโปรแกรมประจำสัปดาห์ที่ออกแบบให้คนเลิกงาน",
     exploreMap:"ดูแผนผังอุทยาน", joinActs:"ดูกิจกรรม",
     heroScript:"ที่ที่เมืองได้หายใจ", evScript:"ทุกวันในสวน", mapScript:"เดินเล่นทั่วอุทยาน", aboutScript:"เรื่องของเรา", heroBig:"สวนของทุก\u2060คน ทุก\u2060วัน",
     aboutLabel:"เกี่ยวกับเรา", aboutA:"GENERA คือปฏิทินกิจกรรมของอุทยาน 100 ปี จุฬาฯ ", aboutHi:"สำหรับคนทำงาน ครอบครัว ผู้สูงอายุ และทุกคนในย่านสามย่าน", aboutB:" ที่อยากรู้ว่าวันนี้สวนมีอะไร แล้วออกมาใช้พื้นที่สีเขียวของเมืองได้ง่ายขึ้น",
@@ -25,12 +25,12 @@ const T = {
     f1:"พักผ่อน ชาร์จพลัง", f1s:"ผ่อนคลาย ฟื้นตัว และคลายเครียด", f2:"กิจกรรมชุมชน", f2s:"กิจกรรมฟรีสำหรับทุกวัย", f3:"พื้นที่สำหรับทุกคน", f3s:"ออกแบบให้ทุกคนใช้ได้สบาย",
     todayEyebrow:"วันนี้ที่สวน", nowEyebrow:"กำลังจัดอยู่ตอนนี้", allDoneToday:"กิจกรรมวันนี้จบแล้ว · กิจกรรมถัดไป", seeDetails:"ดูรายละเอียด",
     moodTitle:"วันนี้รู้สึกอย่างไร", moodSub:"เลือกอารมณ์ของคุณ แล้วเราจะหากิจกรรมที่เหมาะให้",
-    realTitle:"กิจกรรมจริงที่กำลังจะมาถึง", realSub:"กิจกรรมที่ประกาศจริงในอุทยาน 100 ปี จุฬาฯ และสวนสาธารณะใกล้เคียง พร้อมแหล่งที่มา", seeAllReal:"ดูกิจกรรมจริงทั้งหมด",
+    realTitle:"กิจกรรมจริงที่กำลังจะมาถึง", realSub:"กิจกรรมที่ประกาศจริงในอุทยาน 100 ปี จุฬาฯ พร้อมแหล่งที่มา", seeAllReal:"ดูกิจกรรมจริงทั้งหมด",
     progTitle:"โปรแกรมประจำสัปดาห์ของ GENERA", progSub:"กิจกรรมเบาๆ หลังเลิกงานที่ GENERA เสนอให้จัดทุกสัปดาห์ (ต้นแบบ ยังไม่ได้จัดจริง)", seeAllProg:"ดูโปรแกรมทั้งหมด",
     parkTitle:"รู้จักอุทยาน 100 ปี จุฬาฯ", parkSub:"สวนสาธารณะที่ออกแบบให้เป็นทั้งที่พักผ่อนและพื้นที่รับน้ำของเมือง", seePlan:"ดูแผนผังอุทยาน",
     parkAbout:"อุทยาน 100 ปี จุฬาลงกรณ์มหาวิทยาลัย เปิดเมื่อ 26 มีนาคม 2560 ในวาระครบรอบ 100 ปีของจุฬาฯ ออกแบบโดย LANDPROCESS (กชกร วรอาคม) ร่วมกับ N7A Architects ทั้งสวนลาดเอียงเพื่อให้น้ำฝนไหลจากหลังคาเขียวผ่านพื้นที่ชุ่มน้ำลงสู่บ่อหน่วงน้ำ ดูแลโดยสำนักงานจัดการทรัพย์สิน จุฬาฯ (PMCU)",
     stats:[["29 ไร่","พื้นที่สีเขียวย่านสวนหลวง–สามย่าน"],["5,200 ตร.ม.","หลังคาเขียวที่เดินขึ้นได้"],["3°","ทั้งสวนลาดเอียงให้น้ำไหลลงบ่อ"],["2560","เปิดวันครบรอบ 100 ปี จุฬาฯ"]],
-    evTitle:"กิจกรรม", evLede:"กิจกรรมจริงในอุทยาน 100 ปี จุฬาฯ และสวนใกล้เคียง รวมกับโปรแกรมที่ GENERA เสนอ ค้นหา กรอง หรือเลือกวันในปฏิทิน",
+    evTitle:"กิจกรรม", evLede:"กิจกรรมจริงในอุทยาน 100 ปี จุฬาฯ รวมกับโปรแกรมที่ GENERA เสนอ ค้นหา กรอง หรือเลือกวันในปฏิทิน",
     searchL:"ค้นหากิจกรรม", searchPh:"เช่น หนังกลางแปลง ดนตรี โยคะ", filters:"ตัวกรอง", all:"ทั้งหมด",
     srcAll:"ทั้งหมด", srcReal:"กิจกรรมจริง", srcProg:"โปรแกรม GENERA",
     week:"สัปดาห์", month:"เดือน", year:"ทั้งปี", backToday:"ไปที่วันนี้",
@@ -94,7 +94,7 @@ const T = {
   en:{
     skip:"Skip to content", nav:{home:"Home",events:"Events",map:"Park plan",about:"About"},
     myBookings:"My activities", menu:"Menu", close:"Close", back:"Go back",
-    heroTitle:"Your community park, your everyday space", heroText:"A prototype activity calendar for Chula Centenary Park — real events in the park and nearby parks, plus a weekly programme designed for people after work.",
+    heroTitle:"Your community park, your everyday space", heroText:"A prototype activity calendar for Chula Centenary Park — real events in the park, plus a weekly programme designed for people after work.",
     exploreMap:"View park plan", joinActs:"See events",
     heroScript:"Where the city slows down", evScript:"Every day in the park", mapScript:"Wander the park", aboutScript:"Our story", heroBig:"A park for everyone, every day",
     aboutLabel:"About us", aboutA:"GENERA is an activity calendar for Chula Centenary Park, ", aboutHi:"made for workers, families, older people and everyone around Samyan", aboutB:" who want to know what's on today and get out into the city's green space more easily.",
@@ -112,12 +112,12 @@ const T = {
     f1:"Rest & recharge", f1s:"Relax, recover and unwind.", f2:"Community activities", f2s:"Free events for all ages.", f3:"Inclusive space", f3s:"Designed for everyone.",
     todayEyebrow:"Today at the park", nowEyebrow:"Happening now", allDoneToday:"Today's activities have finished · Up next", seeDetails:"See details",
     moodTitle:"How do you feel today?", moodSub:"Pick a mood and we'll show activities that fit.",
-    realTitle:"Real events coming up", realSub:"Announced events at Chula Centenary Park and nearby public parks, each with its source", seeAllReal:"See all real events",
+    realTitle:"Real events coming up", realSub:"Announced events at Chula Centenary Park, each with its source", seeAllReal:"See all real events",
     progTitle:"GENERA weekly programme", progSub:"Gentle after-work sessions GENERA proposes to run every week (prototype — not running yet)", seeAllProg:"See the whole programme",
     parkTitle:"About Chula Centenary Park", parkSub:"A public park designed to be both a place to rest and a rainwater sponge for the city", seePlan:"View park plan",
     parkAbout:"Chulalongkorn University Centenary Park opened on 26 March 2017 for the university's 100th anniversary. Designed by LANDPROCESS (Kotchakorn Voraakhom) with N7A Architects, the whole park slopes so rain flows from the green roof through constructed wetlands into the retention pond. It is managed by Chula's Property Management Office (PMCU).",
     stats:[["29 rai","of green space in Suan Luang–Samyan"],["5,200 m²","walkable green roof"],["3°","site-wide slope that drains to the pond"],["2017","opened on Chula's 100th anniversary"]],
-    evTitle:"Events", evLede:"Real events at Chula Centenary Park and nearby parks, alongside the programme GENERA proposes. Search, filter or pick a day on the calendar.",
+    evTitle:"Events", evLede:"Real events at Chula Centenary Park, alongside the programme GENERA proposes. Search, filter or pick a day on the calendar.",
     searchL:"Search activities", searchPh:"e.g. outdoor cinema, music, yoga", filters:"Filters", all:"All",
     srcAll:"All", srcReal:"Real events", srcProg:"GENERA programme",
     week:"Week", month:"Month", year:"Year", backToday:"Go to today",
@@ -814,7 +814,7 @@ function renderPanel(){
     head.innerHTML=`<h2 id="pTitle" class="head-title" tabindex="-1">${esc(t("fTitle"))}</h2>${closeBtn()}`;
     const radios=(name,opts,cur)=>opts.map(([v,l,sub,ic])=>`<label class="opt"><input type="radio" name="${name}" value="${v}" ${(cur||"")===v?"checked":""}>${ic?icon(ic):""}<span><b>${esc(l)}</b>${sub?`<span>${esc(sub)}</span>`:""}</span></label>`).join("");
     body.innerHTML=`<form class="d-content filters-form" id="fForm">
-      <fieldset><legend>${esc(t("fPark"))}</legend>${radios("park",[["",t("any")],["chula",t("parkOpt").chula,"","trees"],["other",t("parkOpt").other,"","map-pin"]],state.park)}</fieldset>
+      ${REAL.some(r=>r.park!=="chula")?`<fieldset><legend>${esc(t("fPark"))}</legend>${radios("park",[["",t("any")],["chula",t("parkOpt").chula,"","trees"],["other",t("parkOpt").other,"","map-pin"]],state.park)}</fieldset>`:""}
       <fieldset><legend>${esc(t("fMood"))}</legend>${radios("mood",[["",t("any")],...Object.entries(MOODS).map(([k,m])=>[k,L(m),S(m,"s"),m.icon])],state.mood)}</fieldset>
       <fieldset><legend>${esc(t("fEffort"))}</legend>${radios("effort",[["",t("any")],...Object.entries(LEVEL).map(([k,l])=>[k,L(l),S(l,"s")])],state.effort)}</fieldset>
       <fieldset><legend>${esc(t("fTod"))}</legend>${radios("tod",[["",t("any")],...Object.entries(t("tod")).map(([k,l])=>[k,l])],state.tod)}</fieldset>
