@@ -434,7 +434,7 @@ function renderHome(){
   $("#ribbon").innerHTML=`<div class="rb-run">${one}</div><div class="rb-run">${one}</div>`;
   $("#moods").innerHTML=Object.entries(MOODS).map(([k,m])=>`<button type="button" class="mood" data-mood="${k}"><span class="mood-ic">${icon(m.icon)}</span><span><b>${esc(L(m))}</b><span>${esc(S(m,"s"))}</span></span></button>`).join("");
   const real=dedupe(upcoming(TODAY,60,false).filter(e=>e.kind==="real"));
-  const chulaFirst=[...real.filter(e=>e.park==="chula"),...real.filter(e=>e.park!=="chula")].slice(0,4).sort((a,b)=>a.key.localeCompare(b.key)||toMin(a.s)-toMin(b.s));
+  const chulaFirst=[...real.filter(e=>e.park==="chula"),...real.filter(e=>e.park!=="chula")].slice(0,8).sort((a,b)=>a.key.localeCompare(b.key)||toMin(a.s)-toMin(b.s));
   $("#realCards").innerHTML=chulaFirst.map(e=>card(e)).join("");
   const nextOf={};upcoming(TODAY,8,false).filter(e=>e.kind==="prog").forEach(e=>{if(!nextOf[e.id])nextOf[e.id]=e;});
   const rows=PROG.map(p=>nextOf[p.id]).filter(Boolean).sort((a,b)=>a.key.localeCompare(b.key)||toMin(a.s)-toMin(b.s));
