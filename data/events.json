@@ -186,6 +186,58 @@
       "poster_only": false
     },
     {
+      "id": "silver-run-6",
+      "title": {
+        "th": "Silver Run Club ครั้งที่ 6",
+        "en": "Silver Run Club #6"
+      },
+      "description": {
+        "th": "วิ่ง–เดินสบาย ๆ สำหรับทุกวัย เน้นพาผู้สูงอายุกับลูกหลานมาออกกำลังกายด้วยกัน จัดโดย Joy Ride Thailand (ลูกรับจ้าง หลานจำเป็น) ปฏิทินงานวิ่งไม่ได้ระบุเวลา เช็กเวลาและลงทะเบียนที่ Eventbrite ของผู้จัด",
+        "en": "An easy run-walk for all ages, aimed at getting older adults moving with their families. Run by Joy Ride Thailand. The running calendars don't list a start time — check the organiser's Eventbrite page."
+      },
+      "date": "2026-04-04",
+      "end_date": "",
+      "start": "",
+      "end": "",
+      "open_end": false,
+      "all_day": true,
+      "park": "chula",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "wellness",
+      "effort": "moderate",
+      "cost": {
+        "th": "",
+        "en": ""
+      },
+      "organiser": {
+        "th": "Joy Ride Thailand · ลูกรับจ้าง หลานจำเป็น",
+        "en": "Joy Ride Thailand"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "RUNLAH · ซิลเวอร์รันคลับ ครั้งที่ 6",
+            "en": "RUNLAH · Silver Run Club #6"
+          },
+          "url": "https://www.runlah.com/th/hJEZsoDW"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
       "id": "rattanakosin-244",
       "title": {
         "th": "ใต้ร่มพระบารมี 244 ปี กรุงรัตนโกสินทร์ · รัตนโกสินทร์มีชีวิต",
@@ -322,6 +374,110 @@
       "poster_only": false
     },
     {
+      "id": "silver-run-9",
+      "title": {
+        "th": "Silver Run Club ครั้งที่ 9",
+        "en": "Silver Run Club #9"
+      },
+      "description": {
+        "th": "วิ่ง–เดินสบาย ๆ สำหรับทุกวัย เน้นพาผู้สูงอายุกับลูกหลานมาออกกำลังกายด้วยกัน จัดโดย Joy Ride Thailand (ลูกรับจ้าง หลานจำเป็น) ปฏิทินงานวิ่งไม่ได้ระบุเวลา เช็กเวลาและลงทะเบียนที่ Eventbrite ของผู้จัด",
+        "en": "An easy run-walk for all ages, aimed at getting older adults moving with their families. Run by Joy Ride Thailand. The running calendars don't list a start time — check the organiser's Eventbrite page."
+      },
+      "date": "2026-07-04",
+      "end_date": "",
+      "start": "",
+      "end": "",
+      "open_end": false,
+      "all_day": true,
+      "park": "chula",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "wellness",
+      "effort": "moderate",
+      "cost": {
+        "th": "",
+        "en": ""
+      },
+      "organiser": {
+        "th": "Joy Ride Thailand · ลูกรับจ้าง หลานจำเป็น",
+        "en": "Joy Ride Thailand"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "Healthserv · ปฏิทินงานวิ่ง 2569",
+            "en": "Healthserv · 2026 running calendar"
+          },
+          "url": "https://healthserv.net/220996"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "silver-run-10",
+      "title": {
+        "th": "Silver Run Club ครั้งที่ 10",
+        "en": "Silver Run Club #10"
+      },
+      "description": {
+        "th": "วิ่ง–เดินสบาย ๆ สำหรับทุกวัย เน้นพาผู้สูงอายุกับลูกหลานมาออกกำลังกายด้วยกัน จัดโดย Joy Ride Thailand (ลูกรับจ้าง หลานจำเป็น) ปฏิทินงานวิ่งไม่ได้ระบุเวลา เช็กเวลาและลงทะเบียนที่ Eventbrite ของผู้จัด",
+        "en": "An easy run-walk for all ages, aimed at getting older adults moving with their families. Run by Joy Ride Thailand. The running calendars don't list a start time — check the organiser's Eventbrite page."
+      },
+      "date": "2026-08-08",
+      "end_date": "",
+      "start": "",
+      "end": "",
+      "open_end": false,
+      "all_day": true,
+      "park": "chula",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "wellness",
+      "effort": "moderate",
+      "cost": {
+        "th": "",
+        "en": ""
+      },
+      "organiser": {
+        "th": "Joy Ride Thailand · ลูกรับจ้าง หลานจำเป็น",
+        "en": "Joy Ride Thailand"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "VING · ปฏิทินงานวิ่ง ก.ค.–ธ.ค. 2569",
+            "en": "VING · Jul–Dec 2026 running calendar"
+          },
+          "url": "https://www.shop.ving.run/blog/thailand-running-events-july-december-2026/188"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
       "id": "obpa-kiangle-2026",
       "title": {
         "th": "โอบป่า เคียงเล พักใจเพ ณ ใจกรุง",
@@ -367,6 +523,58 @@
             "en": "Lanner News · event announcement (TH)"
           },
           "url": "https://lannernews.com/24082569-01/"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "silver-run-11",
+      "title": {
+        "th": "Silver Run Club ครั้งที่ 11",
+        "en": "Silver Run Club #11"
+      },
+      "description": {
+        "th": "วิ่ง–เดินสบาย ๆ สำหรับทุกวัย เน้นพาผู้สูงอายุกับลูกหลานมาออกกำลังกายด้วยกัน จัดโดย Joy Ride Thailand (ลูกรับจ้าง หลานจำเป็น) ปฏิทินงานวิ่งไม่ได้ระบุเวลา เช็กเวลาและลงทะเบียนที่ Eventbrite ของผู้จัด",
+        "en": "An easy run-walk for all ages, aimed at getting older adults moving with their families. Run by Joy Ride Thailand. The running calendars don't list a start time — check the organiser's Eventbrite page."
+      },
+      "date": "2026-09-12",
+      "end_date": "",
+      "start": "",
+      "end": "",
+      "open_end": false,
+      "all_day": true,
+      "park": "chula",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "wellness",
+      "effort": "moderate",
+      "cost": {
+        "th": "",
+        "en": ""
+      },
+      "organiser": {
+        "th": "Joy Ride Thailand · ลูกรับจ้าง หลานจำเป็น",
+        "en": "Joy Ride Thailand"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "RUNLAH · Silver Run Club 11",
+            "en": "RUNLAH · Silver Run Club 11"
+          },
+          "url": "https://www.runlah.com/th/7N5CUPmf"
         }
       ],
       "image": "",
@@ -501,6 +709,287 @@
             "en": "Thai Post (stamp trail)"
           },
           "url": "https://www.thaipost.net/public-relations-news/1091235/"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "wat-banthat-oct",
+      "title": {
+        "th": "งานวัดบรรทัดทอง ตอน ป่าช้าแตก",
+        "en": "Banthat Thong Temple Fair: “Pacha Taek” (Halloween)"
+      },
+      "description": {
+        "th": "งานวัดแบบไทยใจกลางเมืองช่วงฮาโลวีน ธีม “ป่าช้าแตก” 7 คืน ที่ลานโกคาร์ทหน้าอุทยาน 100 ปี จุฬาฯ ฝั่งถนนบรรทัดทอง ททท. ลงในปฏิทินกิจกรรมเดือนตุลาคม มีรายงานว่ามีบ้านผีสิงและขบวนผี ร้านส่วนใหญ่รับเงินสด",
+        "en": "A Halloween-season Thai temple fair, theme 'Pacha Taek' (the graveyard breaks loose), over seven evenings on the go-kart lot in front of Chula Centenary Park, Banthat Thong Road side. Listed in TAT's October events calendar; reports mention a haunted house and a ghost parade. Stalls are mostly cash."
+      },
+      "date": "2026-10-26",
+      "end_date": "2026-11-01",
+      "start": "17:00",
+      "end": "23:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "chula",
+      "venue": {
+        "th": "ลานโกคาร์ท หน้าอุทยานฝั่งถนนบรรทัดทอง",
+        "en": "Go-kart lot, Banthat Thong Road side of the park"
+      },
+      "category": "market",
+      "effort": "light",
+      "cost": {
+        "th": "",
+        "en": ""
+      },
+      "organiser": {
+        "th": "",
+        "en": ""
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "TAT News · ปฏิทินกิจกรรม ต.ค. 2569",
+            "en": "TAT News · October 2026 events calendar"
+          },
+          "url": "https://www.tatnews.org/2026/09/october-event-and-calendar/"
+        },
+        {
+          "label": {
+            "th": "Explera · Wat Banthat Thong Temple Fair 2026",
+            "en": "Explera · Wat Banthat Thong Temple Fair 2026"
+          },
+          "url": "https://www.explera.co.th/blog/2026-10-01-wat-banthat-thong-temple-fair-bangkok-2026-agent-guide/"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-01-benjasiri",
+      "title": {
+        "th": "ดนตรีในสวน: Bangkok String Quartet",
+        "en": "Music in the Park: Bangkok String Quartet"
+      },
+      "description": {
+        "th": "วงเครื่องสายสี่ชิ้นบรรเลงเพลงคลาสสิกและเพลงคุ้นหู งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น.",
+        "en": "A string quartet playing classical pieces and familiar tunes. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00."
+      },
+      "date": "2026-11-01",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "benjasiri",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "lumpini-aerobics-nov",
+      "title": {
+        "th": "แอโรบิกสวนลุมพินี ประจำเดือนพฤศจิกายน",
+        "en": "Lumpini Park aerobics — November"
+      },
+      "description": {
+        "th": "เต้นแอโรบิกฟรีทุกวันที่ลานแอโรบิกสวนลุมพินี (หลังพระบรมรูป ร.6) ผู้นำเต้นเดือนนี้หมุนเวียนกันมาหลายทีม เช่น ครูแมว ครูตุ๊ก ครูน้อย Zumba Thailand THE DIVA THAILAND และ JETTS FITNESS TEAM ท่าเต้นพื้นฐาน ทำตามได้ง่าย มือใหม่มาได้เลย",
+        "en": "Free aerobics every day at Lumpini Park's aerobics ground (behind the King Rama VI statue). This month's leaders rotate between several teams — including Kru Maew, Kru Tuk, Kru Noi, Zumba Thailand, THE DIVA THAILAND and JETTS FITNESS TEAM. Basic, easy-to-follow routines; beginners welcome."
+      },
+      "date": "2026-11-01",
+      "end_date": "2026-11-30",
+      "start": "18:00",
+      "end": "19:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "lumpini",
+      "venue": {
+        "th": "ลานแอโรบิก หลังพระบรมรูป ร.6",
+        "en": "Aerobics ground behind the King Rama VI statue"
+      },
+      "category": "wellness",
+      "effort": "moderate",
+      "cost": {
+        "th": "ฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร · สวนลุมพินี",
+        "en": "Bangkok Metropolitan Administration · Lumpini Park"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "18:00–19:00",
+          "th": "จันทร์–ศุกร์ รอบ 1 · ผู้นำเต้นของ กทม.",
+          "en": "Mon–Fri, round 1 · BMA instructor"
+        },
+        {
+          "time": "19:00–20:00",
+          "th": "จันทร์–ศุกร์ รอบ 2 · ซุมบ้า",
+          "en": "Mon–Fri, round 2 · Zumba"
+        },
+        {
+          "time": "17:00–18:00",
+          "th": "เสาร์–อาทิตย์และวันหยุด มีรอบเดียว",
+          "en": "Sat, Sun & holidays · one round"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "โปสเตอร์ผู้นำเต้นแอโรบิก พ.ย. จากแชททีม",
+            "en": "November aerobics leader posters from team chat"
+          },
+          "url": ""
+        },
+        {
+          "label": {
+            "th": "ข่าวประชาสัมพันธ์ กทม. · แอโรบิกสวนลุมพินีกลับมาจัดตามปกติ (18:00 และ 19:00 น.)",
+            "en": "BMA press release · Lumpini aerobics resumes (18:00 and 19:00)"
+          },
+          "url": "https://pr-bangkok.com/?p=592293"
+        },
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · แอโรบิกสวนลุมพินี (เวลารอบ, เม.ย. 69)",
+            "en": "Bangkok Biz News · Lumpini aerobics (session times, Apr 2026)"
+          },
+          "url": "https://www.bangkokbiznews.com/lifestyle/judprakai/1229082"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "rbso-somdetya-1101",
+      "title": {
+        "th": "ดนตรีในอุทยาน: RBSO Light Orchestra",
+        "en": "Music in the Garden: RBSO Light Orchestra"
+      },
+      "description": {
+        "th": "คอนเสิร์ตเฉลิมพระเกียรติ “ดนตรีในอุทยาน” ประจำปี 2569 บรรเลงโดยวง RBSO Light Orchestra ทุกวันอาทิตย์ของเดือนพฤศจิกายน เข้าชมฟรี นักร้องรับเชิญรอบนี้: สรวีย์ ธนพูนหิรัญ (ผิงผิง), ดร.ดวงดาว เถาว์หิรัญ, ถิรวัฒน์ ศรีสุรางค์ ประตูเปิด 15:30 น. และมีถ่ายทอดสดทางเฟซบุ๊ก",
+        "en": "The 2026 “Music in the Garden” royal-tribute concerts by the RBSO Light Orchestra, every Sunday in November. Free. Guest singers this week: สรวีย์ ธนพูนหิรัญ (ผิงผิง), ดร.ดวงดาว เถาว์หิรัญ, ถิรวัฒน์ ศรีสุรางค์. Gates open at 15:30; also streamed live on Facebook."
+      },
+      "date": "2026-11-01",
+      "end_date": "",
+      "start": "16:30",
+      "end": "18:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "somdetya",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "วงดุริยางค์ซิมโฟนีกรุงเทพ (RBSO)",
+        "en": "Royal Bangkok Symphony Orchestra (RBSO)"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "15:30",
+          "th": "เปิดประตู",
+          "en": "Gates open"
+        },
+        {
+          "time": "16:30–18:00",
+          "th": "คอนเสิร์ต",
+          "en": "Concert"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "HealthServ · ดนตรีในสวน/ดนตรีในอุทยาน 2569",
+            "en": "HealthServ · park concerts 2026"
+          },
+          "url": "https://healthserv.net/healthupdate/221552"
         }
       ],
       "image": "",
@@ -715,6 +1204,223 @@
       "poster_only": false
     },
     {
+      "id": "mip-11-07-benjasiri",
+      "title": {
+        "th": "ดนตรีในสวน: Bangkok Brass Quintet",
+        "en": "Music in the Park: Bangkok Brass Quintet"
+      },
+      "description": {
+        "th": "วงเครื่องเป่าทองเหลืองห้าชิ้น เสียงทรัมเป็ตและทรอมโบนสไตล์คลาสสิก งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น.",
+        "en": "A five-piece brass ensemble with a classic trumpet-and-trombone sound. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00."
+      },
+      "date": "2026-11-07",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "benjasiri",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-08-rama8",
+      "title": {
+        "th": "ดนตรีในสวน: วงดนตรีไทยกรุงเทพมหานคร",
+        "en": "Music in the Park: Bangkok Thai Music Ensemble"
+      },
+      "description": {
+        "th": "วงดนตรีไทยของกรุงเทพมหานคร บรรเลงริมแม่น้ำเจ้าพระยา งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น. หมายเหตุ: Time Out และรายการของทีมตรงกัน มีเพียงกรุงเทพธุรกิจที่ระบุเป็นวงโปงลางมหานคร",
+        "en": "Bangkok's Thai music ensemble, by the Chao Phraya River. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00. Note: Time Out and the team's list agree; only Bangkok Biz News lists Pong Lang Maha Nakhon."
+      },
+      "date": "2026-11-08",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "rama8",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "rbso-somdetya-1108",
+      "title": {
+        "th": "ดนตรีในอุทยาน: RBSO Light Orchestra",
+        "en": "Music in the Garden: RBSO Light Orchestra"
+      },
+      "description": {
+        "th": "คอนเสิร์ตเฉลิมพระเกียรติ “ดนตรีในอุทยาน” ประจำปี 2569 บรรเลงโดยวง RBSO Light Orchestra ทุกวันอาทิตย์ของเดือนพฤศจิกายน เข้าชมฟรี นักร้องรับเชิญรอบนี้: วินัย พันธุรักษ์, ดร.ดวงดาว เถาว์หิรัญ, สุรพัฒน์ โสภณวิมลรุจน์, อิสรพงศ์ ดอกยอ ประตูเปิด 15:30 น. และมีถ่ายทอดสดทางเฟซบุ๊ก",
+        "en": "The 2026 “Music in the Garden” royal-tribute concerts by the RBSO Light Orchestra, every Sunday in November. Free. Guest singers this week: วินัย พันธุรักษ์, ดร.ดวงดาว เถาว์หิรัญ, สุรพัฒน์ โสภณวิมลรุจน์, อิสรพงศ์ ดอกยอ. Gates open at 15:30; also streamed live on Facebook."
+      },
+      "date": "2026-11-08",
+      "end_date": "",
+      "start": "16:30",
+      "end": "18:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "somdetya",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "วงดุริยางค์ซิมโฟนีกรุงเทพ (RBSO)",
+        "en": "Royal Bangkok Symphony Orchestra (RBSO)"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "15:30",
+          "th": "เปิดประตู",
+          "en": "Gates open"
+        },
+        {
+          "time": "16:30–18:00",
+          "th": "คอนเสิร์ต",
+          "en": "Concert"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "HealthServ · ดนตรีในสวน/ดนตรีในอุทยาน 2569",
+            "en": "HealthServ · park concerts 2026"
+          },
+          "url": "https://healthserv.net/healthupdate/221552"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
       "id": "picnic-1112",
       "title": {
         "th": "Picnic in the Park",
@@ -799,6 +1505,223 @@
       "poster_only": false
     },
     {
+      "id": "mip-11-14-benjakitti",
+      "title": {
+        "th": "ดนตรีในสวน: BMA Band",
+        "en": "Music in the Park: BMA Band"
+      },
+      "description": {
+        "th": "วงดนตรีประจำกรุงเทพมหานคร เล่นเพลงไทยและสากลฟังสบาย งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น.",
+        "en": "Bangkok's own municipal band, playing easy-listening Thai and international songs. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00."
+      },
+      "date": "2026-11-14",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stannington_Brass_Band_concert_at_Wetherby_Bandstand_%2819th_September_2021%29_001.jpg?width=960",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-15-lumpini",
+      "title": {
+        "th": "ดนตรีในสวน: บางกอกลีลาศ #7",
+        "en": "Music in the Park: Bangkok Ballroom #7"
+      },
+      "description": {
+        "th": "ลีลาศยามเย็นที่ลุมพินีสถาน รอบนี้เฉพาะผู้ที่ลงทะเบียนล่วงหน้า งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น.",
+        "en": "An evening of ballroom dancing at Lumphinisathan — registered participants only. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00."
+      },
+      "date": "2026-11-15",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "lumpini",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "ฟรี (เฉพาะผู้ลงทะเบียน)",
+        "en": "Free (registered participants only)"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "รอบนี้ต้องลงทะเบียนล่วงหน้า ดูประกาศของ กทม.",
+          "en": "Advance registration required — see the BMA announcement."
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "rbso-somdetya-1115",
+      "title": {
+        "th": "ดนตรีในอุทยาน: RBSO Light Orchestra",
+        "en": "Music in the Garden: RBSO Light Orchestra"
+      },
+      "description": {
+        "th": "คอนเสิร์ตเฉลิมพระเกียรติ “ดนตรีในอุทยาน” ประจำปี 2569 บรรเลงโดยวง RBSO Light Orchestra ทุกวันอาทิตย์ของเดือนพฤศจิกายน เข้าชมฟรี นักร้องรับเชิญรอบนี้: ธนัชศลักษณ์ ฮัดสัน (อลิศ), ดร.ดวงดาว เถาว์หิรัญ, รัฐพงศ์ ปิติชาญ ประตูเปิด 15:30 น. และมีถ่ายทอดสดทางเฟซบุ๊ก",
+        "en": "The 2026 “Music in the Garden” royal-tribute concerts by the RBSO Light Orchestra, every Sunday in November. Free. Guest singers this week: ธนัชศลักษณ์ ฮัดสัน (อลิศ), ดร.ดวงดาว เถาว์หิรัญ, รัฐพงศ์ ปิติชาญ. Gates open at 15:30; also streamed live on Facebook."
+      },
+      "date": "2026-11-15",
+      "end_date": "",
+      "start": "16:30",
+      "end": "18:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "somdetya",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "วงดุริยางค์ซิมโฟนีกรุงเทพ (RBSO)",
+        "en": "Royal Bangkok Symphony Orchestra (RBSO)"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "15:30",
+          "th": "เปิดประตู",
+          "en": "Gates open"
+        },
+        {
+          "time": "16:30–18:00",
+          "th": "คอนเสิร์ต",
+          "en": "Concert"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "HealthServ · ดนตรีในสวน/ดนตรีในอุทยาน 2569",
+            "en": "HealthServ · park concerts 2026"
+          },
+          "url": "https://healthserv.net/healthupdate/221552"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
       "park": "chula",
       "category": "music",
       "effort": "light",
@@ -876,6 +1799,583 @@
       ]
     },
     {
+      "id": "reading5",
+      "title": {
+        "th": "Reading in the Park EP5",
+        "en": "Reading in the Park EP5"
+      },
+      "description": {
+        "th": "นั่งอ่านหนังสือกับคนแปลกหน้าแบบไม่ใช้โทรศัพท์ แล้วคุยกันเรื่องวรรณกรรม ศิลปะ และวัฒนธรรมเป็นกลุ่มเล็ก นำหนังสือหรือ e-reader และเสื่อมาเอง",
+        "en": "Read with strangers, phones off, then chat in small groups about literature, art and culture. Bring a book or e-reader and a mat."
+      },
+      "date": "2026-11-21",
+      "end_date": "",
+      "start": "15:30",
+      "end": "18:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "อัฒจันทร์หลัก",
+        "en": "Main Amphitheatre"
+      },
+      "category": "culture",
+      "effort": "gentle",
+      "cost": {
+        "th": "ฟรี (ลงทะเบียนล่วงหน้า)",
+        "en": "Free with registration"
+      },
+      "organiser": {
+        "th": "Bangkok Literature & Arts Festival × กทม.",
+        "en": "Bangkok Literature & Arts Festival × BMA"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "Time Out Thailand",
+            "en": "Time Out Thailand"
+          },
+          "url": "https://www.timeout.com/bangkok/news/reading-in-the-park-returns-to-benjakitti-110626"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-21-benjakitti",
+      "title": {
+        "th": "ดนตรีในสวน: The Generate",
+        "en": "Music in the Park: The Generate"
+      },
+      "description": {
+        "th": "วงดนตรีสดเล่นเพลงป๊อปฟังสบายริมทะเลสาบ งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น. วันนี้มี 3 เวทีพร้อมกัน: สวนเบญจกิติ สวนสันติชัยปราการ และอุทยานเบญจสิริ",
+        "en": "A live band playing easy pop by the lake. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00. Three stages run at once today: Benjakitti, Santichaiprakan and Benjasiri parks."
+      },
+      "date": "2026-11-21",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-21-santi",
+      "title": {
+        "th": "ดนตรีในสวน: The Bangkok Contemp Band",
+        "en": "Music in the Park: The Bangkok Contemp Band"
+      },
+      "description": {
+        "th": "วงดนตรีร่วมสมัย ใต้ป้อมพระสุเมรุ ริมเจ้าพระยา งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น. วันนี้มี 3 เวทีพร้อมกัน: สวนเบญจกิติ สวนสันติชัยปราการ และอุทยานเบญจสิริ หมายเหตุ: Time Out และรายการของทีมตรงกัน มีเพียงกรุงเทพธุรกิจที่ระบุเป็นวงดนตรีไทยกรุงเทพมหานคร",
+        "en": "A contemporary band beneath Phra Sumen Fort on the river. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00. Three stages run at once today: Benjakitti, Santichaiprakan and Benjasiri parks. Note: Time Out and the team's list agree; only Bangkok Biz News lists Bangkok's Thai music ensemble."
+      },
+      "date": "2026-11-21",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "santi",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-21-benjasiri",
+      "title": {
+        "th": "ดนตรีในสวน: Jerguntee",
+        "en": "Music in the Park: Jerguntee"
+      },
+      "description": {
+        "th": "วงดนตรีสดเล่นเพลงฟังสบายยามเย็นใจกลางสุขุมวิท งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น. วันนี้มี 3 เวทีพร้อมกัน: สวนเบญจกิติ สวนสันติชัยปราการ และอุทยานเบญจสิริ",
+        "en": "A live set for a relaxed evening in the heart of Sukhumvit. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00. Three stages run at once today: Benjakitti, Santichaiprakan and Benjasiri parks."
+      },
+      "date": "2026-11-21",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "benjasiri",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-22-wachira",
+      "title": {
+        "th": "ดนตรีในสวน: BKK Jazz Group",
+        "en": "Music in the Park: BKK Jazz Group"
+      },
+      "description": {
+        "th": "แจ๊สยามเย็นใต้ร่มไม้ในสวนรถไฟ งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น. วันนี้มี 3 เวทีพร้อมกัน: สวนวชิรเบญจทัศ สวนหลวงพระราม 8 และสวนเบญจกิติ หมายเหตุ: รายการของทีมและกรุงเทพธุรกิจตรงกัน มีเพียง Time Out ที่ระบุสวนเบญจกิติ",
+        "en": "Evening jazz under the trees of Rot Fai Park. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00. Three stages run at once today: Wachirabenchathat, Rama VIII and Benjakitti parks. Note: The team's list and Bangkok Biz News agree; only Time Out lists Benjakitti Park."
+      },
+      "date": "2026-11-22",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "wachira",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-22-rama8",
+      "title": {
+        "th": "ดนตรีในสวน: โปงลางมหานคร",
+        "en": "Music in the Park: Ponglang Maha Nakhon"
+      },
+      "description": {
+        "th": "ดนตรีพื้นบ้านอีสาน โปงลาง แคน พิณ จังหวะสนุก งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น. วันนี้มี 3 เวทีพร้อมกัน: สวนวชิรเบญจทัศ สวนหลวงพระราม 8 และสวนเบญจกิติ หมายเหตุ: Time Out และรายการของทีมตรงกัน มีเพียงกรุงเทพธุรกิจที่ระบุเป็น The Bangkok Contemp Band",
+        "en": "Lively Isan folk music — pong lang, khaen and phin. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00. Three stages run at once today: Wachirabenchathat, Rama VIII and Benjakitti parks. Note: Time Out and the team's list agree; only Bangkok Biz News lists The Bangkok Contemp Band."
+      },
+      "date": "2026-11-22",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "rama8",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-22-benjakitti",
+      "title": {
+        "th": "ดนตรีในสวน: HIRAN Band / TOR KRITSAKORN",
+        "en": "Music in the Park: HIRAN Band / TOR KRITSAKORN"
+      },
+      "description": {
+        "th": "HIRAN Band พร้อมแขกรับเชิญพิเศษ ต่อ กฤษกร งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น. วันนี้มี 3 เวทีพร้อมกัน: สวนวชิรเบญจทัศ สวนหลวงพระราม 8 และสวนเบญจกิติ หมายเหตุ: รายการของทีมและกรุงเทพธุรกิจระบุสวนเบญจกิติ ส่วน Time Out ไม่ระบุสถานที่",
+        "en": "HIRAN Band with special guest Tor Kritsakorn. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00. Three stages run at once today: Wachirabenchathat, Rama VIII and Benjakitti parks. Note: The team's list and Bangkok Biz News say Benjakitti; Time Out doesn't name a venue."
+      },
+      "date": "2026-11-22",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "rbso-somdetya-1122",
+      "title": {
+        "th": "ดนตรีในอุทยาน: RBSO Light Orchestra",
+        "en": "Music in the Garden: RBSO Light Orchestra"
+      },
+      "description": {
+        "th": "คอนเสิร์ตเฉลิมพระเกียรติ “ดนตรีในอุทยาน” ประจำปี 2569 บรรเลงโดยวง RBSO Light Orchestra ทุกวันอาทิตย์ของเดือนพฤศจิกายน เข้าชมฟรี นักร้องรับเชิญรอบนี้: รุ่งฤดี แพ่งผ่องใส, ดร.ดวงดาว เถาว์หิรัญ, โฉมวิลัย ยูฮันเงาะ ประตูเปิด 15:30 น. และมีถ่ายทอดสดทางเฟซบุ๊ก",
+        "en": "The 2026 “Music in the Garden” royal-tribute concerts by the RBSO Light Orchestra, every Sunday in November. Free. Guest singers this week: รุ่งฤดี แพ่งผ่องใส, ดร.ดวงดาว เถาว์หิรัญ, โฉมวิลัย ยูฮันเงาะ. Gates open at 15:30; also streamed live on Facebook."
+      },
+      "date": "2026-11-22",
+      "end_date": "",
+      "start": "16:30",
+      "end": "18:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "somdetya",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "วงดุริยางค์ซิมโฟนีกรุงเทพ (RBSO)",
+        "en": "Royal Bangkok Symphony Orchestra (RBSO)"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "15:30",
+          "th": "เปิดประตู",
+          "en": "Gates open"
+        },
+        {
+          "time": "16:30–18:00",
+          "th": "คอนเสิร์ต",
+          "en": "Concert"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "HealthServ · ดนตรีในสวน/ดนตรีในอุทยาน 2569",
+            "en": "HealthServ · park concerts 2026"
+          },
+          "url": "https://healthserv.net/healthupdate/221552"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
       "id": "pymk",
       "title": {
         "th": "PYMK The Concert: Melody in the Garden",
@@ -925,6 +2425,698 @@
       ],
       "image": "https://unsplash.com/photos/GviNzTLMBA8/download?w=960",
       "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-28-benjakitti-dance",
+      "title": {
+        "th": "ดนตรีในสวน: Sustain & Step from D Dance Thailand",
+        "en": "Music in the Park: Sustain & Step from D Dance Thailand"
+      },
+      "description": {
+        "th": "โชว์เต้นจาก D Dance Thailand งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น.",
+        "en": "A dance show by D Dance Thailand. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00."
+      },
+      "date": "2026-11-28",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-28-teska",
+      "title": {
+        "th": "ดนตรีในสวน: TESKA Winds",
+        "en": "Music in the Park: TESKA Winds"
+      },
+      "description": {
+        "th": "วงเครื่องเป่าลมไม้และทองเหลือง บรรเลงเพลงคลาสสิกและเพลงประกอบภาพยนตร์ งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น. หมายเหตุ: Time Out และกรุงเทพธุรกิจระบุลุมพินีสถาน สวนลุมพินี (รายการในแชททีมเขียนว่าสวนเบญจกิติ)",
+        "en": "A wind ensemble playing classical pieces and film music. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00. Note: Time Out and Bangkok Biz News both say Lumphinisathan, Lumpini Park (the team chat said Benjakitti)."
+      },
+      "date": "2026-11-28",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "lumpini",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "medmusic5",
+      "title": {
+        "th": "MedMusic in the Park ครั้งที่ 5: Incognito",
+        "en": "MedMusic in the Park #5: Incognito"
+      },
+      "description": {
+        "th": "เทศกาลดนตรีในสวนครั้งที่ 5 ของโรงพยาบาลเมดพาร์ค ธีม “Jazz in Motion” พบกับ Incognito วงแอซิดแจ๊สจากอังกฤษ (ก่อตั้งปี 1979 นำโดย Jean-Paul ‘Bluey’ Maunick) และแขกรับเชิญ หนึ่ง ETC. จัดที่ลานอัฒจันทร์สวนเบญจกิติ โดยมี กทม. สนับสนุนพื้นที่ เข้าฟรี แต่ต้องลงทะเบียนรับ E-Ticket ล่วงหน้า",
+        "en": "MedPark Hospital's fifth free music-in-the-park festival, themed “Jazz in Motion”: British acid-jazz band Incognito (founded 1979, led by Jean-Paul ‘Bluey’ Maunick) with guest Nueng ETC. At the Benjakitti Park amphitheatre, with the venue supported by the BMA. Free, but you need to register for an e-ticket first."
+      },
+      "date": "2026-11-28",
+      "end_date": "",
+      "start": "16:00",
+      "end": "20:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "ลานอัฒจันทร์ (Amphitheater)",
+        "en": "Amphitheatre"
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "ฟรี (ต้องลงทะเบียนรับ E-Ticket)",
+        "en": "Free (e-ticket registration required)"
+      },
+      "organiser": {
+        "th": "โรงพยาบาลเมดพาร์ค × กรุงเทพมหานคร",
+        "en": "MedPark Hospital × BMA"
+      },
+      "registration": {
+        "text": {
+          "th": "ลงทะเบียนรับ E-Ticket ฟรี",
+          "en": "Register for a free e-ticket"
+        },
+        "url": "https://medpark.hospital/2026MedMusic57"
+      },
+      "schedule": [
+        {
+          "time": "16:00–20:00",
+          "th": "เทศกาลดนตรี Jazz in Motion",
+          "en": "Jazz in Motion festival"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · MedMusic in the Park 2026",
+            "en": "Bangkok Biz News · MedMusic in the Park 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/lifestyle/judprakai/1258189"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-29-benjakitti",
+      "title": {
+        "th": "ดนตรีในสวน: BMO: Bangkok Metropolitan Orchestra",
+        "en": "Music in the Park: BMO: Bangkok Metropolitan Orchestra"
+      },
+      "description": {
+        "th": "วงออร์เคสตราของกรุงเทพมหานคร ปิดท้ายเดือนด้วยเพลงคลาสสิกเต็มวง งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น.",
+        "en": "Bangkok's own orchestra closes the month with a full classical programme. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00."
+      },
+      "date": "2026-11-29",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "mip-11-29-lumpini",
+      "title": {
+        "th": "ดนตรีในสวน: ประชันดนตรีไทยกรุงเทพมหานคร",
+        "en": "Music in the Park: Bangkok Thai Music Contest"
+      },
+      "description": {
+        "th": "การประชันวงดนตรีไทยของกรุงเทพมหานคร งานเทศกาล “ดนตรีในสวน 6 สวนรอบกรุงเทพ” ของ กทม. จัดทุกเสาร์–อาทิตย์ตลอดเดือนพฤศจิกายน นั่งฟังเพลงไทย–สากลรับลมหนาว เข้าชมฟรี เริ่ม 17:00 น.",
+        "en": "Bangkok's Thai classical music competition. Part of Bangkok's “Music in the Park” festival across six city parks — every Saturday and Sunday in November, Thai and international music in the cool-season breeze. Free, from 17:00."
+      },
+      "date": "2026-11-29",
+      "end_date": "",
+      "start": "17:00",
+      "end": "",
+      "open_end": true,
+      "all_day": false,
+      "park": "lumpini",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "17:00",
+          "th": "เริ่มการแสดง",
+          "en": "Performance starts"
+        },
+        {
+          "time": "—",
+          "th": "ควรเตรียม: เสื่อปูนั่ง พัดหรือร่ม และขวดน้ำส่วนตัว · ทิ้งขยะให้ถูกที่ · แนะนำเดินทางด้วย BTS/MRT/รถเมล์",
+          "en": "Bring: A picnic mat, a fan or umbrella and your own water bottle · use the bins · BTS, MRT or bus recommended"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · ตารางดนตรีในสวน พ.ย. 69",
+            "en": "Bangkok Biz News · Music in the Park, Nov 2026"
+          },
+          "url": "https://www.bangkokbiznews.com/news/1259149"
+        },
+        {
+          "label": {
+            "th": "Time Out Thailand · ดนตรีในสวน พ.ย. (29 ต.ค.)",
+            "en": "Time Out Thailand · Music in the Park, Nov (29 Oct)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/music-in-the-park-102926"
+        },
+        {
+          "label": {
+            "th": "รายการจากแชททีม (โพสต์ กทม.)",
+            "en": "List from team chat (BMA post)"
+          },
+          "url": ""
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "rbso-somdetya-1129",
+      "title": {
+        "th": "ดนตรีในอุทยาน: RBSO Light Orchestra",
+        "en": "Music in the Garden: RBSO Light Orchestra"
+      },
+      "description": {
+        "th": "คอนเสิร์ตเฉลิมพระเกียรติ “ดนตรีในอุทยาน” ประจำปี 2569 บรรเลงโดยวง RBSO Light Orchestra ทุกวันอาทิตย์ของเดือนพฤศจิกายน เข้าชมฟรี นักร้องรับเชิญรอบนี้: พันธนนท์ วังกะหาด (โก๊ะตุลย์), ปกรณ์ พรพิสุทธิ์, ดร.ดวงดาว เถาว์หิรัญ ประตูเปิด 15:30 น. และมีถ่ายทอดสดทางเฟซบุ๊ก",
+        "en": "The 2026 “Music in the Garden” royal-tribute concerts by the RBSO Light Orchestra, every Sunday in November. Free. Guest singers this week: พันธนนท์ วังกะหาด (โก๊ะตุลย์), ปกรณ์ พรพิสุทธิ์, ดร.ดวงดาว เถาว์หิรัญ. Gates open at 15:30; also streamed live on Facebook."
+      },
+      "date": "2026-11-29",
+      "end_date": "",
+      "start": "16:30",
+      "end": "18:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "somdetya",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "music",
+      "effort": "gentle",
+      "cost": {
+        "th": "เข้าชมฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "วงดุริยางค์ซิมโฟนีกรุงเทพ (RBSO)",
+        "en": "Royal Bangkok Symphony Orchestra (RBSO)"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "15:30",
+          "th": "เปิดประตู",
+          "en": "Gates open"
+        },
+        {
+          "time": "16:30–18:00",
+          "th": "คอนเสิร์ต",
+          "en": "Concert"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "HealthServ · ดนตรีในสวน/ดนตรีในอุทยาน 2569",
+            "en": "HealthServ · park concerts 2026"
+          },
+          "url": "https://healthserv.net/healthupdate/221552"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "suanluang-flowers-2026",
+      "title": {
+        "th": "งานพรรณไม้งามอร่ามสวนหลวง ร.9 ประจำปี 2569",
+        "en": "Suan Luang Rama IX Flower Festival 2026"
+      },
+      "description": {
+        "th": "งานดอกไม้ประจำปีของสวนหลวง ร.9 กลับมา 10 วันเต็ม แปลงดอกไม้เมืองหนาวและสวนจัดแสดงกระจายทั่วพื้นที่กว่า 500 ไร่ มีตลาดต้นไม้และของกิน การแสดงทางวัฒนธรรม ดนตรีสด และไฟประดับสวนช่วงค่ำ จัดโดยมูลนิธิสวนหลวง ร.9 ร่วมกับ กทม. และภาคีหลายหน่วยงาน สวนกว้างมาก ใส่รองเท้าสบาย ๆ และเผื่อเวลาเดิน",
+        "en": "Suan Luang Rama IX's yearly flower festival is back for ten days: cool-season flower beds and themed gardens across the 500-rai park, plant and food markets, cultural shows, live music and lit-up gardens after dark. By the Suan Luang Rama IX Foundation with the BMA and partners. The park is huge — wear comfortable shoes and allow time to walk."
+      },
+      "date": "2026-12-01",
+      "end_date": "2026-12-10",
+      "start": "05:00",
+      "end": "19:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "suanluang",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "rest",
+      "effort": "moderate",
+      "cost": {
+        "th": "ค่าเข้า 20 บาท/คน · รถยนต์ 50 บาท",
+        "en": "B20 per person · B50 per car"
+      },
+      "organiser": {
+        "th": "มูลนิธิสวนหลวง ร.9 × กรุงเทพมหานคร",
+        "en": "Suan Luang Rama IX Foundation × BMA"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "05:00–19:00",
+          "th": "เปิดทุกวัน 1–10 ธ.ค. (Sanook ระบุปิด 20:00 น. ควรเช็กอีกครั้ง)",
+          "en": "Open daily, 1–10 Dec (Sanook lists closing at 20:00 — worth re-checking)"
+        },
+        {
+          "time": "—",
+          "th": "เดินทาง: MRT สายสีเหลือง สถานีสวนหลวง ร.9",
+          "en": "Getting there: MRT Yellow Line, Suan Luang Rama IX station"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · งานพรรณไม้งามอร่ามสวนหลวง ร.9 ปี 2569 (17 พ.ย.)",
+            "en": "Bangkok Biz News · Suan Luang Rama IX Flower Festival 2026 (17 Nov)"
+          },
+          "url": "https://www.bangkokbiznews.com/news/news-update/1261185"
+        },
+        {
+          "label": {
+            "th": "Sanook · งานพรรณไม้งามอร่ามสวนหลวง ร.9 ปี 2569",
+            "en": "Sanook · Suan Luang Rama IX Flower Festival 2026"
+          },
+          "url": "https://www.sanook.com/news/9910966/"
+        },
+        {
+          "label": {
+            "th": "Time Out Bangkok · Suan Luang Rama IX Flower Festival",
+            "en": "Time Out Bangkok · Suan Luang Rama IX Flower Festival"
+          },
+          "url": "https://www.timeout.com/bangkok/news/suan-luang-rama-ix-flower-festival-2026-in-bangkok-091126"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "lumpini-aerobics-dec",
+      "title": {
+        "th": "แอโรบิกสวนลุมพินี ประจำเดือนธันวาคม",
+        "en": "Lumpini Park aerobics — December"
+      },
+      "description": {
+        "th": "เต้นแอโรบิกฟรีทุกวันที่ลานแอโรบิกสวนลุมพินี (หลังพระบรมรูป ร.6) ท่าพื้นฐาน มือใหม่ทำตามได้ ยังไม่ได้รับโปสเตอร์รายชื่อผู้นำเต้นเดือนนี้ เวลาด้านล่างอิงตามรอบปกติของ กทม.",
+        "en": "Free aerobics every day at Lumpini Park's aerobics ground (behind the King Rama VI statue). Basic routines that beginners can follow. We don't have this month's instructor poster yet; the times below follow the BMA's regular sessions."
+      },
+      "date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "start": "18:00",
+      "end": "19:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "lumpini",
+      "venue": {
+        "th": "ลานแอโรบิก หลังพระบรมรูป ร.6",
+        "en": "Aerobics ground behind the King Rama VI statue"
+      },
+      "category": "wellness",
+      "effort": "moderate",
+      "cost": {
+        "th": "ฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "กรุงเทพมหานคร · สวนลุมพินี",
+        "en": "Bangkok Metropolitan Administration · Lumpini Park"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [
+        {
+          "time": "18:00–19:00",
+          "th": "จันทร์–ศุกร์ รอบ 1",
+          "en": "Mon–Fri, round 1"
+        },
+        {
+          "time": "19:00–20:00",
+          "th": "จันทร์–ศุกร์ รอบ 2",
+          "en": "Mon–Fri, round 2"
+        },
+        {
+          "time": "17:00–18:00",
+          "th": "เสาร์–อาทิตย์และวันหยุด มีรอบเดียว",
+          "en": "Sat, Sun & holidays · one round"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "th": "ข่าวประชาสัมพันธ์ กทม. · แอโรบิกสวนลุมพินีกลับมาจัดตามปกติ (18:00 และ 19:00 น.)",
+            "en": "BMA press release · Lumpini aerobics resumes (18:00 and 19:00)"
+          },
+          "url": "https://pr-bangkok.com/?p=592293"
+        },
+        {
+          "label": {
+            "th": "กรุงเทพธุรกิจ · แอโรบิกสวนลุมพินี (เวลารอบ, เม.ย. 69)",
+            "en": "Bangkok Biz News · Lumpini aerobics (session times, Apr 2026)"
+          },
+          "url": "https://www.bangkokbiznews.com/lifestyle/judprakai/1229082"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
+    },
+    {
+      "id": "dhamma-benjakitti-1205",
+      "title": {
+        "th": "ธรรมะในสวน · ธันวาคม",
+        "en": "Dhamma in the Park — December"
+      },
+      "description": {
+        "th": "กิจกรรมเช้าวันเสาร์แรกของเดือนที่สวนเบญจกิติ โดยศูนย์ฯ สิริกิติ์ ร่วมกับ กทม. (ปีที่ 3) แต่ละเดือนสลับกันระหว่างพระนักเทศน์และผู้เชี่ยวชาญด้านสุขภาพกาย–ใจ ฟรี ผู้จัดเตรียมเสื่อและเก้าอี้ไว้ให้ ยังไม่ประกาศวิทยากรและหัวข้อของเดือนธันวาคม และจุดจัดงานเคยย้ายระหว่างลานองค์พระกับอาคารโรงงานยาสูบ 5 ควรเช็กเพจ QSNCC ก่อนไป",
+        "en": "A first-Saturday-of-the-month morning session at Benjakitti Park, run by QSNCC with the BMA (now in its third year). Months alternate between Buddhist monks and body-and-mind health experts. Free; mats and chairs provided. December's speaker and topic haven't been announced, and the spot has moved between the Buddha image plaza and Tobacco Factory Building 5 — check QSNCC's page before going."
+      },
+      "date": "2026-12-05",
+      "end_date": "",
+      "start": "08:30",
+      "end": "10:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "benjakitti",
+      "venue": {
+        "th": "ลานองค์พระ (ยืนยันอีกครั้ง)",
+        "en": "Buddha image plaza (to be confirmed)"
+      },
+      "category": "wellness",
+      "effort": "gentle",
+      "cost": {
+        "th": "ฟรี",
+        "en": "Free"
+      },
+      "organiser": {
+        "th": "ศูนย์การประชุมแห่งชาติสิริกิติ์ × กรุงเทพมหานคร",
+        "en": "QSNCC × Bangkok Metropolitan Administration"
+      },
+      "registration": {
+        "text": {
+          "th": "",
+          "en": ""
+        },
+        "url": ""
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "ThaiPR · ธรรมะในสวน ปีที่ 3 จัดทุกเสาร์แรกของเดือนตลอดปี 2569",
+            "en": "ThaiPR · Dhamma in the Park year 3, every first Saturday through 2026"
+          },
+          "url": "https://www.thaipr.net/?p=3687970"
+        },
+        {
+          "label": {
+            "th": "QSNCC · Happening",
+            "en": "QSNCC · Happening"
+          },
+          "url": "https://www.qsncc.com/en/whats-on/happening"
+        }
+      ],
+      "image": "",
+      "venue_check": true,
+      "poster_only": false
+    },
+    {
+      "id": "silver-run-14",
+      "title": {
+        "th": "Silver Run Club ครั้งที่ 14",
+        "en": "Silver Run Club #14"
+      },
+      "description": {
+        "th": "วิ่ง–เดินช่วงเย็น 1 ชั่วโมงสำหรับทุกวัย ไม่เน้นความเร็ว ชวนคนวัย 40+ คนทำงานที่ไม่เคยออกกำลังกาย ลูกหลานที่พาพ่อแม่มาเดิน และครอบครัวที่มีผู้ใช้วีลแชร์ ช่วงบ่ายมีกิจกรรม Inclusive Healthspan Village, OLDlympics และเวิร์กช็อปเรื่องการหกล้มในผู้สูงอายุ จุดนัด: เข้าทางถนนบรรทัดทอง ไปที่จุดจอดรถ 1 ขึ้นลิฟต์ เดินไปทางร้านชาตรามือ ทีมงานอยู่ทางขวา",
+        "en": "A one-hour evening run-walk for all ages — no pace pressure. Aimed at people 40+ starting out, office workers who never exercise, adult children bringing parents, and families with a wheelchair user. Afternoon add-ons: an Inclusive Healthspan Village, 'OLDlympics' and a workshop on falls in older age. Meet: enter from Banthat Thong Road to car park 1, take the lift up, walk towards the ChaTraMue shop; the team is on the right."
+      },
+      "date": "2026-12-10",
+      "end_date": "",
+      "start": "17:00",
+      "end": "18:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "chula",
+      "venue": {
+        "th": "",
+        "en": ""
+      },
+      "category": "wellness",
+      "effort": "moderate",
+      "cost": {
+        "th": "",
+        "en": ""
+      },
+      "organiser": {
+        "th": "Joy Ride Thailand · ลูกรับจ้าง หลานจำเป็น",
+        "en": "Joy Ride Thailand"
+      },
+      "registration": {
+        "text": {
+          "th": "ลงทะเบียนที่ Eventbrite",
+          "en": "Register on Eventbrite"
+        },
+        "url": "https://www.eventbrite.com/e/silver-run-club-14-tickets-1989190433133"
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "Eventbrite · Silver Run Club 14",
+            "en": "Eventbrite · Silver Run Club 14"
+          },
+          "url": "https://www.eventbrite.com/e/silver-run-club-14-tickets-1989190433133"
+        }
+      ],
+      "image": "",
+      "venue_check": true,
       "poster_only": false
     },
     {
@@ -985,6 +3177,65 @@
           "url": "https://web.facebook.com/TimeOutBangkokTH/posts/pfbid032Xzvz91mGcbMm5pM4FUdqLC9eQApvPtaz1jmxQXffqYoGP5mb2kb8NueXqw62URzl"
         }
       ]
+    },
+    {
+      "id": "redcross-2027",
+      "title": {
+        "th": "งานกาชาด ประจำปี 2570",
+        "en": "Red Cross Fair 2027"
+      },
+      "description": {
+        "th": "งานกาชาดประจำปีกลับมาที่สวนลุมพินี 14 วันเต็ม ภายใต้แนวคิด ‘ล้านดวงใจ ล้านการให้ ล้านรอยยิ้ม’ มีร้านอาหารและของดีจากทั่วประเทศ ร้านค้า เกมงานวัด เครื่องเล่น และสอยดาวลุ้นรางวัล รายได้สมทบงานของสภากาชาดไทย เข้างานฟรี คนเยอะมากช่วงค่ำและวันหยุด แนะนำเดินทางด้วย MRT สีลม หรือ BTS ศาลาแดง",
+        "en": "The annual Red Cross Fair returns to Lumphini Park for 14 days, themed ‘a million hearts, a million gifts, a million smiles’. Food and products from around Thailand, shopping stalls, classic fair games, rides and prize draws, with proceeds supporting the Thai Red Cross. Free entry. Very crowded in the evenings and at weekends — MRT Silom or BTS Sala Daeng is easiest."
+      },
+      "date": "2027-01-18",
+      "end_date": "2027-01-31",
+      "start": "11:00",
+      "end": "22:00",
+      "open_end": false,
+      "all_day": false,
+      "park": "lumpini",
+      "venue": {
+        "th": "ทั่วสวนลุมพินี",
+        "en": "Across Lumphini Park"
+      },
+      "category": "market",
+      "effort": "light",
+      "cost": {
+        "th": "เข้างานฟรี",
+        "en": "Free entry"
+      },
+      "organiser": {
+        "th": "สภากาชาดไทย",
+        "en": "Thai Red Cross Society"
+      },
+      "registration": {
+        "text": {
+          "th": "ร่วมสนุกออนไลน์ได้ที่ iredcross.org",
+          "en": "Online games and draws at iredcross.org"
+        },
+        "url": "https://www.iredcross.org"
+      },
+      "schedule": [],
+      "sources": [
+        {
+          "label": {
+            "th": "Time Out Thailand · งานกาชาด 18–31 ม.ค. 2570",
+            "en": "Time Out Thailand · Red Cross Fair, 18–31 Jan 2027 (TH)"
+          },
+          "url": "https://www.timeout.com/bangkok/th/news/red-cross-fair-101226"
+        },
+        {
+          "label": {
+            "th": "Time Out Bangkok · Red Cross Fair January 2027",
+            "en": "Time Out Bangkok · Red Cross Fair January 2027"
+          },
+          "url": "https://www.timeout.com/bangkok/news/bangkoks-red-cross-fair-this-january-2027-082226"
+        }
+      ],
+      "image": "",
+      "venue_check": false,
+      "poster_only": false
     }
   ]
 }
