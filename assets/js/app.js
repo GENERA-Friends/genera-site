@@ -364,7 +364,7 @@ function media(e){
     if(ph)return `<div class="card-media"><img src="${ph}" alt="" loading="lazy"><span class="tag" style="--c:${CATS[e.cat].c}"><i></i>${esc(L(CATS[e.cat]))}</span><span class="pz-chip"><b>${a.d}</b>${esc(fmt(a.y,a.m,a.d,{month:"short"}))}</span>${saveBtn(e)}</div>`;
     return `<div class="card-media poster" style="--c:${CATS[e.cat].c}"><span class="pz-ic">${icon(CATS[e.cat].icon)}</span><span class="pz-date"><b>${a.d}</b>${esc(fmt(a.y,a.m,a.d,{month:"short"}))}</span><span class="pz-park">${esc(L(PARKS[e.park]))}</span><span class="tag" style="--c:${CATS[e.cat].c}"><i></i>${esc(L(CATS[e.cat]))}</span>${saveBtn(e)}</div>`;
   }
-  return `<div class="card-media"><img src="${IMG[e.id]||IMG[e.img]}" alt="" loading="lazy" onerror="${fb(e)}"><span class="tag" style="--c:${CATS[e.cat].c}"><i></i>${esc(L(CATS[e.cat]))}</span>${saveBtn(e)}</div>`;
+  return `<div class="card-media"><img src="${(e.kind==="real"?IMG[e.id]:null)||IMG[e.img]}" alt="" loading="lazy" onerror="${fb(e)}"><span class="tag" style="--c:${CATS[e.cat].c}"><i></i>${esc(L(CATS[e.cat]))}</span>${saveBtn(e)}</div>`;
 }
 function card(e,showDate=true){
   const st=statusOf(e), left=seatsLeft(e), almost=left!=null&&left>0&&left/e.cap<.25&&!isPast(e), rt=rangeText(e);
@@ -723,7 +723,7 @@ function renderPanel(){
     const st=statusOf(e),rt=rangeText(e);
     head.innerHTML=`${backBtn()}<span class="cat-line" style="--c:${CATS[e.cat].c}"><span class="dot" aria-hidden="true"></span>${esc(L(CATS[e.cat]))}</span>${saveBtn(e)}${closeBtn()}`;
     const vph=e.kind==="real"&&!IMG[e.id]&&IMG["park:"+e.park];
-    const top=vph?`<div class="d-media"><img src="${vph}" alt=""><span class="venue-cap">${esc((state.lang==="th"?"ภาพสถานที่: ":"Venue photo: ")+L(PARKS[e.park]))}</span></div>`:e.kind==="real"&&!IMG[e.id]?`<div class="d-media poster" style="--c:${CATS[e.cat].c}"><span class="pz-ic">${icon(CATS[e.cat].icon)}</span><span class="pz-park">${esc(L(PARKS[e.park]))}</span></div>`:`<div class="d-media"><img src="${IMG[e.id]||IMG[e.img]}" alt="" onerror="${fb(e)}"></div>`;
+    const top=vph?`<div class="d-media"><img src="${vph}" alt=""><span class="venue-cap">${esc((state.lang==="th"?"ภาพสถานที่: ":"Venue photo: ")+L(PARKS[e.park]))}</span></div>`:e.kind==="real"&&!IMG[e.id]?`<div class="d-media poster" style="--c:${CATS[e.cat].c}"><span class="pz-ic">${icon(CATS[e.cat].icon)}</span><span class="pz-park">${esc(L(PARKS[e.park]))}</span></div>`:`<div class="d-media"><img src="${(e.kind==="real"?IMG[e.id]:null)||IMG[e.img]}" alt="" onerror="${fb(e)}"></div>`;
     let facts=fact("calendar-days",t("fDate"),rt||fmtLong(e),rt?fmtLong(e):"")+fact("clock",t("fTime"),timeRange(e),st?st.txt:"")+fact("map-pin",t("fPlace"),placeOf(e),e.kind==="real"?S(PARKS[e.park],"d"):"");
     let extra="";
     if(e.kind==="real"){
