@@ -66,7 +66,7 @@
       "effort": "light",
       "covered": false,
       "capacity": 20,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Outdoor_Yoga_At_the_Park.jpg/960px-Outdoor_Yoga_At_the_Park.jpg",
+      "image": "assets/img/uploads/programme-yoga.jpg",
       "bring": {
         "th": "เสื้อผ้าสบายๆ ขวดน้ำ (มีเสื่อให้ยืม)",
         "en": "Comfortable clothes and water (mats provided)"
@@ -114,7 +114,7 @@
       "effort": "gentle",
       "covered": false,
       "capacity": 40,
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Busker_%28photo_by_Garry_Knight%29.jpg?width=960",
+      "image": "assets/img/uploads/programme-music.jpg",
       "bring": {
         "th": "เสื่อสำหรับนั่งบนอัฒจันทร์",
         "en": "A mat for the grass terraces"
@@ -138,7 +138,7 @@
       "effort": "moderate",
       "covered": false,
       "capacity": 20,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2008_Oliver_community_garden_BaltimoreMD_PhotoBy_SusanReimer_BaltimoreSun_3926429108.jpg/960px-2008_Oliver_community_garden_BaltimoreMD_PhotoBy_SusanReimer_BaltimoreSun_3926429108.jpg",
+      "image": "assets/img/uploads/programme-garden.jpg",
       "bring": {
         "th": "หมวก รองเท้าหุ้มส้น ขวดน้ำ",
         "en": "A hat, closed shoes and water"
